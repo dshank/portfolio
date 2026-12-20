@@ -1,0 +1,143 @@
+﻿.ax_default {
+  font-family:'Avenir';
+  font-weight:normal;
+  font-style:normal;
+  font-size:13px;
+  letter-spacing:normal;
+  color:#333333;
+  vertical-align:none;
+  text-align:center;
+  line-height:normal;
+  text-transform:none;
+}
+.fontawesome {
+}
+.shape {
+}
+.box_1 {
+}
+.box_2 {
+}
+.image {
+  color:#000000;
+}
+.heading_1 {
+  font-family:'Avenir';
+  font-weight:bold;
+  font-style:normal;
+  font-size:32px;
+  text-align:left;
+}
+.heading_2 {
+  font-family:'Avenir';
+  font-weight:bold;
+  font-style:normal;
+  font-size:24px;
+  text-align:left;
+}
+.heading_3 {
+  font-family:'Avenir';
+  font-weight:bold;
+  font-style:normal;
+  font-size:18px;
+  text-align:left;
+}
+.heading_4 {
+  font-family:'Avenir';
+  font-weight:bold;
+  font-style:normal;
+  font-size:14px;
+  text-align:left;
+}
+.heading_5 {
+  font-family:'Avenir';
+  font-weight:bold;
+  font-style:normal;
+  text-align:left;
+}
+.heading_6 {
+  font-family:'Avenir';
+  font-weight:bold;
+  font-style:normal;
+  font-size:10px;
+  text-align:left;
+}
+.label {
+  font-family:'Avenir';
+  font-weight:normal;
+  font-style:normal;
+  text-align:left;
+}
+.paragraph {
+  font-family:'Avenir';
+  font-weight:normal;
+  font-style:normal;
+  color:#15243E;
+  text-align:left;
+}
+.text_link {
+  color:#5F9FBD;
+}
+.text_link_mouse_over {
+}
+.text_link_mouse_down {
+}
+.form_hint {
+  color:#999999;
+}
+.form_disabled {
+}
+.line {
+}
+.vertical_line {
+}
+.flow_shape {
+}
+.fontawesome1 {
+}
+.materialicons {
+  font-family:'Material Icons';
+  font-weight:400;
+  font-style:normal;
+  font-size:36px;
+  text-align:left;
+}
+.icon {
+}
+.ellipse {
+}
+.materialicons1 {
+  font-family:'Material Icons';
+  font-weight:400;
+  font-style:normal;
+  font-size:48px;
+  color:#000000;
+}
+.box_11 {
+}
+.label1 {
+  font-size:14px;
+  text-align:left;
+}
+.paragraph1 {
+  font-size:12px;
+  text-align:left;
+}
+.button {
+}
+.radio_button {
+  text-align:left;
+}
+.shape1 {
+}
+.text_area {
+  color:#000000;
+  text-align:left;
+}
+.image1 {
+  color:#000000;
+}
+.link_button {
+  color:#169BD5;
+}
+textarea, select, input, button, div, svg { outline: none; }
