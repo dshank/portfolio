@@ -1,0 +1,715 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>Turbopatent</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link href="resources/css/axure_rp_page.css" type="text/css" rel="stylesheet"/>
+    <link href="data/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="files/turbopatent/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+    <style type="text/css">
+@font-face {
+font-family: 'DINPro-Regular';
+src: url('http://danshank.com/fonts/DINPro-Regular.eot');
+src: local('☺'), url('http://danshank.com/fonts/DINPro-Regular.woff') format('woff'), url('http://danshank.com/fonts/DINPro-Regular.ttf') format('truetype'), url('http://danshank.com/fonts/DINPro-Regular.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'DINPro-Medium';
+src: url('http://danshank.com/fonts/DINPro-Medium.eot');
+src: local('☺'), url('http://danshank.com/fonts/DINPro-Medium.woff') format('woff'), url('http://danshank.com/fonts/DINPro-Medium.ttf') format('truetype'), url('http://danshank.com/fonts/DINPro-Light.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'DINPro-Light';
+src: url('http://danshank.com/fonts/DINPro-Light.eot');
+src: local('☺'), url('http://danshank.com/fonts/DINPro-Light.woff') format('woff'), url('http://danshank.com/fonts/DINPro-Light.ttf') format('truetype'), url('http://danshank.com/fonts/DINPro-Light.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <link href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" type="text/css" rel="stylesheet"/>
+    <style type="text/css">
+@font-face {
+font-family: 'ProximaNova-Reg';
+src: url('http://danshank.com/fonts/ProximaNova-Reg.eot');
+src: local('☺'), url('http://danshank.com/fonts/ProximaNova-Reg.woff') format('woff'), url('http://danshank.com/fonts/ProximaNova-Reg.ttf') format('truetype'), url('http://danshank.com/fonts/ProximaNova-Reg.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'ProximaNova-Sbold';
+src: url('http://danshank.com/fonts/ProximaNova-Sbold.eot');
+src: local('☺'), url('http://danshank.com/fonts/ProximaNova-Sbold.woff') format('woff'), url('http://danshank.com/fonts/ProximaNova-Sbold.ttf') format('truetype'), url('http://danshank.com/fonts/ProximaNova-Sbold.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'ProximaNova-RegIt';
+src: url('http://danshank.com/fonts/ProximaNova-RegIt.eot');
+src: local('☺'), url('http://danshank.com/fonts/ProximaNova-RegIt.woff') format('woff'), url('http://danshank.com/fonts/ProximaNova-RegIt.ttf') format('truetype'), url('http://danshank.com/fonts/ProximaNova-RegIt.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" type="text/css" rel="stylesheet"/>
+    <style type="text/css">
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-BookOblique.eot');
+  src: url('http://danshank.com/fonts/Avenir-BookOblique.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-BookOblique.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-BookOblique.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-BookOblique.svg#Avenir-BookOblique') format('svg');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-Heavy.eot');
+  src: url('http://danshank.com/fonts/Avenir-Heavy.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-Heavy.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-Heavy.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-Heavy.svg#Avenir-Heavy') format('svg');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-HeavyOblique.eot');
+  src: url('http://danshank.com/fonts/Avenir-HeavyOblique.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-HeavyOblique.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-HeavyOblique.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-HeavyOblique.svg#Avenir-HeavyOblique') format('svg');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-Book.eot');
+  src: url('http://danshank.com/fonts/Avenir-Book.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-Book.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-Book.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-Book.svg#Avenir-Book') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+    </style>
+    <script src="resources/scripts/jquery-3.7.1.min.js"></script>
+    <script src="resources/scripts/axure/axQuery.js"></script>
+    <script src="resources/scripts/axure/globals.js"></script>
+    <script src="resources/scripts/axutils.js"></script>
+    <script src="resources/scripts/axure/annotation.js"></script>
+    <script src="resources/scripts/axure/axQuery.std.js"></script>
+    <script src="resources/scripts/axure/doc.js"></script>
+    <script src="resources/scripts/messagecenter.js"></script>
+    <script src="resources/scripts/axure/events.js"></script>
+    <script src="resources/scripts/axure/recording.js"></script>
+    <script src="resources/scripts/axure/action.js"></script>
+    <script src="resources/scripts/axure/expr.js"></script>
+    <script src="resources/scripts/axure/geometry.js"></script>
+    <script src="resources/scripts/axure/flyout.js"></script>
+    <script src="resources/scripts/axure/model.js"></script>
+    <script src="resources/scripts/axure/repeater.js"></script>
+    <script src="resources/scripts/axure/sto.js"></script>
+    <script src="resources/scripts/axure/utils.temp.js"></script>
+    <script src="resources/scripts/axure/variables.js"></script>
+    <script src="resources/scripts/axure/drag.js"></script>
+    <script src="resources/scripts/axure/move.js"></script>
+    <script src="resources/scripts/axure/visibility.js"></script>
+    <script src="resources/scripts/axure/style.js"></script>
+    <script src="resources/scripts/axure/adaptive.js"></script>
+    <script src="resources/scripts/axure/tree.js"></script>
+    <script src="resources/scripts/axure/init.temp.js"></script>
+    <script src="resources/scripts/axure/legacy.js"></script>
+    <script src="resources/scripts/axure/viewer.js"></script>
+    <script src="resources/scripts/axure/math.js"></script>
+    <script src="resources/scripts/axure/jquery.nicescroll.min.js"></script>
+    <script src="data/document.js"></script>
+    <script src="files/turbopatent/data.js"></script>
+    <script type="text/javascript">
+      $axure.utils.getTransparentGifPath = function() { return 'resources/images/transparent.gif'; };
+      $axure.utils.getOtherPath = function() { return 'resources/Other.html'; };
+      $axure.utils.getReloadPath = function() { return 'resources/reload.html'; };
+    </script>
+  </head>
+  <body>
+    <div id="base" class="">
+
+      <!-- Unnamed (Header) -->
+      <div id="u890" class="nopointer  ax_default">
+
+        <!-- Intro (Dynamic panel) -->
+        <div id="u891" class="ax_default" data-label="Intro">
+          <div id="u891_state0" class="panel_state" data-label="State1" style="">
+            <div id="u891_state0_content" class="panel_state_content">
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u892" class="ax_default label transition notrs">
+                <div id="u892_div" class=""></div>
+                <div id="u892_text" class="text ">
+                  <p><span style="color:#3399CC;">Dan Shank</span><span style="color:#15243E;">, a Product Designer jack-of-all-trades</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u893" class="ax_default shape transition notrs" selectiongroup="u890nav">
+                <div id="u893_div" class=""></div>
+                <div id="u893_text" class="text ">
+                  <p><span>Projects</span></p>
+                </div>
+              </div>
+
+              <!-- about (Rectangle) -->
+              <div id="u894" class="ax_default shape transition notrs" data-label="about" selectiongroup="u890nav">
+                <div id="u894_div" class=""></div>
+                <div id="u894_text" class="text ">
+                  <p><span>About me</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u895" class="ax_default shape transition notrs" selectiongroup="u890nav">
+                <div id="u895_div" class=""></div>
+                <div id="u895_text" class="text ">
+                  <p><span>Resume</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unnamed (Contact) -->
+        <div id="u896" class="nopointer  ax_default">
+
+          <!-- footer (Group) -->
+          <div id="u897" class="ax_default" data-label="footer" data-left="769" data-top="31" data-width="0" data-height="0" layer-opacity="1">
+
+            <!-- contact bar (Dynamic panel) -->
+            <div id="u898" class="ax_default" data-label="contact bar">
+              <div id="u898_state0" class="panel_state" data-label="State1" style="">
+                <div id="u898_state0_content" class="panel_state_content">
+
+                  <!-- Unnamed (Group) -->
+                  <div id="u899" class="ax_default" data-left="0" data-top="0" data-width="161" data-height="30" layer-opacity="1">
+
+                    <!-- email (Rectangle) -->
+                    <div id="u900" class="ax_default paragraph transition notrs" data-label="email">
+                      <div id="u900_div" class=""></div>
+                      <div id="u900_text" class="text ">
+                        <p><span>dan@danshank.com</span></p>
+                      </div>
+                    </div>
+
+                    <!-- email icon (Rectangle) -->
+                    <div id="u901" class="ax_default fontawesome transition notrs" data-label="email icon">
+                      <div id="u901_div" class=""></div>
+                      <div id="u901_text" class="text ">
+                        <p><span>mail_outline</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Unnamed (Group) -->
+                  <div id="u902" class="ax_default" data-left="7" data-top="37" data-width="125" data-height="19" layer-opacity="1">
+
+                    <!-- linkedin (Rectangle) -->
+                    <div id="u903" class="ax_default paragraph transition notrs" data-label="linkedin">
+                      <div id="u903_div" class=""></div>
+                      <div id="u903_text" class="text ">
+                        <p><span>LinkedIn Profile</span></p>
+                      </div>
+                    </div>
+
+                    <!-- Unnamed (Shape) -->
+                    <div id="u904" class="ax_default icon transition notrs">
+                      <svg data="images/dan_shank_ux_portfolio/u53.svg" id="u904_img" class="img generatedImage">
+
+  <defs>
+    <pattern id="u904_img_bgp" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+    <mask fill="white" id="u904_img_cl2">
+      <path d="M 2.77734375 6.937499999999993  L 2.77734375 15.070312500000007  L 5.484375 15.070312500000007  L 5.484375 6.937499999999993  L 2.77734375 6.937499999999993  Z M 5.23828125 5.431640625  C 5.51953125 5.162109374999993  5.66015625 4.828124999999993  5.66015625 4.4296875  C 5.652343749999991 4.023437499999998  5.511718749999991 3.6874999999999956  5.23828125 3.4218749999999933  C 4.964843750000009 3.1562499999999907  4.601562499999996 3.0234375  4.1484375 3.0234375  C 3.6953125000000044 3.0234375  3.3261718750000044 3.1562499999999907  3.041015625 3.4218749999999933  C 2.7558593749999956 3.6874999999999956  2.6132812500000138 4.023437499999998  2.6132812500000138 4.4296875  C 2.6132812500000138 4.828124999999993  2.7519531249999907 5.162109374999993  3.0292968749999862 5.431640625  C 3.3066406249999813 5.701171875000007  3.6679687500000138 5.8359375  4.11328125 5.8359375  L 4.125000000000014 5.8359375  C 4.585937500000019 5.8359375  4.95703125 5.701171875000007  5.23828125 5.431640625  Z M 12.515625 10.72265625  L 12.515625 15.070312500000007  L 15.22265625 15.070312500000007  L 15.22265625 10.40625  C 15.22265625 9.203124999999991  14.937499999999995 8.292968749999996  14.367187499999986 7.675781249999993  C 13.796875000000018 7.058593749999991  13.04296875 6.75  12.105468750000014 6.75  C 11.042968750000005 6.75  10.226562499999995 7.20703125  9.656249999999986 8.12109375  L 9.679687500000014 8.12109375  L 9.679687500000014 6.937499999999993  L 6.972656250000013 6.937499999999993  C 6.99609375 7.453125  6.99609375 10.164062500000005  6.972656250000013 15.070312500000007  L 9.679687500000014 15.070312500000007  L 9.679687500000014 10.523437499999993  C 9.679687500000014 10.226562499999995  9.707031250000005 10.007812500000007  9.761718749999986 9.867187500000007  C 9.87890625 9.593749999999995  10.0546875 9.361328124999991  10.289062499999986 9.169921874999993  C 10.523437500000014 8.978515624999996  10.812499999999982 8.882812500000007  11.156250000000014 8.882812500000007  C 12.062500000000005 8.882812500000007  12.515625 9.496093750000005  12.515625 10.72265625  Z M 17.009765625000014 0.9902343750000068  C 17.669921875000004 1.6503906249999978  18 2.445312500000002  18 3.375  L 18 14.625  C 18 15.554687499999998  17.669921875000004 16.349609375  17.009765625000014 17.009765624999993  C 16.349609374999982 17.669921875000004  15.554687500000018 18  14.625 18  L 3.375 18  C 2.4453124999999813 18  1.6503906250000182 17.669921875000004  0.9902343749999863 17.009765624999993  C 0.33007812499999545 16.349609375  0 15.554687499999998  0 14.625  L 0 3.375  C 0 2.445312500000002  0.33007812499999545 1.6503906249999978  0.9902343749999863 0.9902343750000068  C 1.6503906250000182 0.33007812499999545  2.4453124999999813 0  3.375 0  L 14.625 0  C 15.554687500000018 0  16.349609374999982 0.33007812499999545  17.009765625000014 0.9902343750000068  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g transform="matrix(1 0 0 1 -7 -37 )">
+    <path d="M 2.77734375 6.937499999999993  L 2.77734375 15.070312500000007  L 5.484375 15.070312500000007  L 5.484375 6.937499999999993  L 2.77734375 6.937499999999993  Z M 5.23828125 5.431640625  C 5.51953125 5.162109374999993  5.66015625 4.828124999999993  5.66015625 4.4296875  C 5.652343749999991 4.023437499999998  5.511718749999991 3.6874999999999956  5.23828125 3.4218749999999933  C 4.964843750000009 3.1562499999999907  4.601562499999996 3.0234375  4.1484375 3.0234375  C 3.6953125000000044 3.0234375  3.3261718750000044 3.1562499999999907  3.041015625 3.4218749999999933  C 2.7558593749999956 3.6874999999999956  2.6132812500000138 4.023437499999998  2.6132812500000138 4.4296875  C 2.6132812500000138 4.828124999999993  2.7519531249999907 5.162109374999993  3.0292968749999862 5.431640625  C 3.3066406249999813 5.701171875000007  3.6679687500000138 5.8359375  4.11328125 5.8359375  L 4.125000000000014 5.8359375  C 4.585937500000019 5.8359375  4.95703125 5.701171875000007  5.23828125 5.431640625  Z M 12.515625 10.72265625  L 12.515625 15.070312500000007  L 15.22265625 15.070312500000007  L 15.22265625 10.40625  C 15.22265625 9.203124999999991  14.937499999999995 8.292968749999996  14.367187499999986 7.675781249999993  C 13.796875000000018 7.058593749999991  13.04296875 6.75  12.105468750000014 6.75  C 11.042968750000005 6.75  10.226562499999995 7.20703125  9.656249999999986 8.12109375  L 9.679687500000014 8.12109375  L 9.679687500000014 6.937499999999993  L 6.972656250000013 6.937499999999993  C 6.99609375 7.453125  6.99609375 10.164062500000005  6.972656250000013 15.070312500000007  L 9.679687500000014 15.070312500000007  L 9.679687500000014 10.523437499999993  C 9.679687500000014 10.226562499999995  9.707031250000005 10.007812500000007  9.761718749999986 9.867187500000007  C 9.87890625 9.593749999999995  10.0546875 9.361328124999991  10.289062499999986 9.169921874999993  C 10.523437500000014 8.978515624999996  10.812499999999982 8.882812500000007  11.156250000000014 8.882812500000007  C 12.062500000000005 8.882812500000007  12.515625 9.496093750000005  12.515625 10.72265625  Z M 17.009765625000014 0.9902343750000068  C 17.669921875000004 1.6503906249999978  18 2.445312500000002  18 3.375  L 18 14.625  C 18 15.554687499999998  17.669921875000004 16.349609375  17.009765625000014 17.009765624999993  C 16.349609374999982 17.669921875000004  15.554687500000018 18  14.625 18  L 3.375 18  C 2.4453124999999813 18  1.6503906250000182 17.669921875000004  0.9902343749999863 17.009765624999993  C 0.33007812499999545 16.349609375  0 15.554687499999998  0 14.625  L 0 3.375  C 0 2.445312500000002  0.33007812499999545 1.6503906249999978  0.9902343749999863 0.9902343750000068  C 1.6503906250000182 0.33007812499999545  2.4453124999999813 0  3.375 0  L 14.625 0  C 15.554687500000018 0  16.349609374999982 0.33007812499999545  17.009765625000014 0.9902343750000068  Z " fill-rule="nonzero" fill="rgba(137, 146, 168, 1)" stroke="none" transform="matrix(1 0 0 1 7 37 )" class="fill" />
+    <path d="M 2.77734375 6.937499999999993  L 2.77734375 15.070312500000007  L 5.484375 15.070312500000007  L 5.484375 6.937499999999993  L 2.77734375 6.937499999999993  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u904_img_cl2)" />
+    <path d="M 5.23828125 5.431640625  C 5.51953125 5.162109374999993  5.66015625 4.828124999999993  5.66015625 4.4296875  C 5.652343749999991 4.023437499999998  5.511718749999991 3.6874999999999956  5.23828125 3.4218749999999933  C 4.964843750000009 3.1562499999999907  4.601562499999996 3.0234375  4.1484375 3.0234375  C 3.6953125000000044 3.0234375  3.3261718750000044 3.1562499999999907  3.041015625 3.4218749999999933  C 2.7558593749999956 3.6874999999999956  2.6132812500000138 4.023437499999998  2.6132812500000138 4.4296875  C 2.6132812500000138 4.828124999999993  2.7519531249999907 5.162109374999993  3.0292968749999862 5.431640625  C 3.3066406249999813 5.701171875000007  3.6679687500000138 5.8359375  4.11328125 5.8359375  L 4.125000000000014 5.8359375  C 4.585937500000019 5.8359375  4.95703125 5.701171875000007  5.23828125 5.431640625  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u904_img_cl2)" />
+    <path d="M 12.515625 10.72265625  L 12.515625 15.070312500000007  L 15.22265625 15.070312500000007  L 15.22265625 10.40625  C 15.22265625 9.203124999999991  14.937499999999995 8.292968749999996  14.367187499999986 7.675781249999993  C 13.796875000000018 7.058593749999991  13.04296875 6.75  12.105468750000014 6.75  C 11.042968750000005 6.75  10.226562499999995 7.20703125  9.656249999999986 8.12109375  L 9.679687500000014 8.12109375  L 9.679687500000014 6.937499999999993  L 6.972656250000013 6.937499999999993  C 6.99609375 7.453125  6.99609375 10.164062500000005  6.972656250000013 15.070312500000007  L 9.679687500000014 15.070312500000007  L 9.679687500000014 10.523437499999993  C 9.679687500000014 10.226562499999995  9.707031250000005 10.007812500000007  9.761718749999986 9.867187500000007  C 9.87890625 9.593749999999995  10.0546875 9.361328124999991  10.289062499999986 9.169921874999993  C 10.523437500000014 8.978515624999996  10.812499999999982 8.882812500000007  11.156250000000014 8.882812500000007  C 12.062500000000005 8.882812500000007  12.515625 9.496093750000005  12.515625 10.72265625  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u904_img_cl2)" />
+    <path d="M 17.009765625000014 0.9902343750000068  C 17.669921875000004 1.6503906249999978  18 2.445312500000002  18 3.375  L 18 14.625  C 18 15.554687499999998  17.669921875000004 16.349609375  17.009765625000014 17.009765624999993  C 16.349609374999982 17.669921875000004  15.554687500000018 18  14.625 18  L 3.375 18  C 2.4453124999999813 18  1.6503906250000182 17.669921875000004  0.9902343749999863 17.009765624999993  C 0.33007812499999545 16.349609375  0 15.554687499999998  0 14.625  L 0 3.375  C 0 2.445312500000002  0.33007812499999545 1.6503906249999978  0.9902343749999863 0.9902343750000068  C 1.6503906250000182 0.33007812499999545  2.4453124999999813 0  3.375 0  L 14.625 0  C 15.554687500000018 0  16.349609374999982 0.33007812499999545  17.009765625000014 0.9902343750000068  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u904_img_cl2)" />
+  </g>
+                      </svg>
+                      <div id="u904_text" class="text " style="display:none; visibility: hidden">
+                        <p></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Unnamed (Group) -->
+                  <div id="u905" class="ax_default" data-left="0" data-top="71" data-width="150" data-height="30" layer-opacity="1">
+
+                    <!-- email (Rectangle) -->
+                    <div id="u906" class="ax_default paragraph transition notrs" data-label="email">
+                      <div id="u906_div" class=""></div>
+                      <div id="u906_text" class="text ">
+                        <p><span>Santa Barbara, CA</span></p>
+                      </div>
+                    </div>
+
+                    <!-- email icon (Rectangle) -->
+                    <div id="u907" class="ax_default fontawesome transition notrs" data-label="email icon">
+                      <div id="u907_div" class=""></div>
+                      <div id="u907_text" class="text ">
+                        <p><span>location_on</span></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Group) -->
+      <div id="u908" class="ax_default" data-left="0" data-top="0" data-width="0" data-height="0" layer-opacity="1">
+      </div>
+
+      <!-- work (Hot spot) -->
+      <div id="u909" class="ax_default" data-label="work">
+      </div>
+
+      <!-- top (Hot spot) -->
+      <div id="u910" class="ax_default" data-label="top">
+      </div>
+
+      <!-- hamburger menu (Dynamic panel) -->
+      <div id="u911" class="ax_default ax_default_hidden" data-label="hamburger menu" style="display:none; visibility: hidden">
+        <div id="u911_state0" class="panel_state" data-label="State1" style="">
+          <div id="u911_state0_content" class="panel_state_content">
+
+            <!-- nav buttons (Group) -->
+            <div id="u912" class="ax_default ax_default_hidden" data-label="nav buttons" style="display:none; visibility: hidden" data-left="0" data-top="43" data-width="84" data-height="148" layer-opacity="1">
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u913" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u913_div" class=""></div>
+                <div id="u913_text" class="text ">
+                  <p><span>Work</span></p>
+                </div>
+              </div>
+
+              <!-- about (Rectangle) -->
+              <div id="u914" class="ax_default shape transition notrs" data-label="about" selectiongroup="nav">
+                <div id="u914_div" class=""></div>
+                <div id="u914_text" class="text ">
+                  <p><span>About me</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u915" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u915_div" class=""></div>
+                <div id="u915_text" class="text ">
+                  <p><span>Contact</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u916" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u916_div" class=""></div>
+                <div id="u916_text" class="text ">
+                  <p><span>Resume</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u917" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u917_div" class=""></div>
+                <div id="u917_text" class="text ">
+                  <p><span>Top</span></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Unnamed (Group) -->
+            <div id="u918" class="ax_default" data-left="0" data-top="0" data-width="36" data-height="36" layer-opacity="0.5">
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u919" class="ax_default box_1 transition notrs">
+                <div id="u919_div" class=""></div>
+                <div id="u919_text" class="text " style="display:none; visibility: hidden">
+                  <p></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Image) -->
+              <div id="u920" class="ax_default image transition notrs">
+                <img id="u920_img" class="img " src="images/hg/u148.png"/>
+                <div id="u920_text" class="text " style="display:none; visibility: hidden">
+                  <p></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Back to projects) -->
+      <div id="u921" class="nopointer  ax_default">
+
+        <!-- back to projects (Dynamic panel) -->
+        <div id="u922" class="ax_default" data-label="back to projects">
+          <div id="u922_state0" class="panel_state" data-label="State1" style="">
+            <div id="u922_state0_content" class="panel_state_content">
+
+              <!-- Unnamed (Image) -->
+              <div id="u923" class="ax_default image transition notrs">
+                <img id="u923_img" class="img " src="images/dan_shank_ux_portfolio/u82.png"/>
+                <div id="u923_text" class="text " style="display:none; visibility: hidden">
+                  <p></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- full screen (Dynamic panel) -->
+      <div id="u924" class="ax_default ax_default_hidden" data-label="full screen" style="display:none; visibility: hidden">
+        <div id="u924_state0" class="panel_state" data-label="drawing" style="">
+          <div id="u924_state0_content" class="panel_state_content">
+
+            <!-- Unnamed (Image) -->
+            <div id="u925" class="ax_default image transition notrs">
+              <img id="u925_img" class="img " src="images/turbopatent/u925.jpg"/>
+              <div id="u925_text" class="text " style="display:none; visibility: hidden">
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="u924_state1" class="panel_state" data-label="claims" style="visibility: hidden;">
+          <div id="u924_state1_content" class="panel_state_content">
+
+            <!-- Unnamed (Image) -->
+            <div id="u926" class="ax_default image transition notrs">
+              <img id="u926_img" class="img " src="images/turbopatent/u926.png"/>
+              <div id="u926_text" class="text " style="display:none; visibility: hidden">
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="u924_state2" class="panel_state" data-label="shell landing" style="visibility: hidden;">
+          <div id="u924_state2_content" class="panel_state_content">
+
+            <!-- Unnamed (Image) -->
+            <div id="u927" class="ax_default image transition notrs">
+              <img id="u927_img" class="img " src="images/turbopatent/u927.jpg"/>
+              <div id="u927_text" class="text " style="display:none; visibility: hidden">
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="u924_state3" class="panel_state" data-label="shell builder" style="visibility: hidden;">
+          <div id="u924_state3_content" class="panel_state_content">
+
+            <!-- Unnamed (Image) -->
+            <div id="u928" class="ax_default image transition notrs">
+              <img id="u928_img" class="img " src="images/turbopatent/u928.jpg"/>
+              <div id="u928_text" class="text " style="display:none; visibility: hidden">
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="u924_state4" class="panel_state" data-label="Architecture" style="visibility: hidden;">
+          <div id="u924_state4_content" class="panel_state_content">
+
+            <!-- Unnamed (Image) -->
+            <div id="u929" class="ax_default image transition notrs">
+              <img id="u929_img" class="img " src="images/turbopatent/u929.jpg"/>
+              <div id="u929_text" class="text " style="display:none; visibility: hidden">
+                <p></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u930" class="ax_default paragraph transition notrs">
+        <div id="u930_div" class=""></div>
+        <div id="u930_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">The Product </span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">A web application suite that assists Patent Attorneys in the Drafting and Prosecution of Patent Applications.&nbsp; There are many different pieces of a patent application (Drawings, Claims, Detailed Description, Forms, etc) as well as many phases of the patenting process and so various modules were created to assist the attorney in each of these areas.</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Group) -->
+      <div id="u931" class="ax_default" data-left="76" data-top="2988" data-width="809" data-height="649" layer-opacity="1">
+
+        <!-- Unnamed (Image) -->
+        <div id="u932" class="ax_default image transition notrs">
+          <img id="u932_img" class="img " src="images/turbopatent/u932.png"/>
+          <div id="u932_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Image) -->
+        <div id="u933" class="ax_default image transition notrs">
+          <img id="u933_img" class="img " src="images/turbopatent/u933.jpg"/>
+          <div id="u933_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Image) -->
+      <div id="u934" class="ax_default image transition notrs">
+        <img id="u934_img" class="img " src="images/turbopatent/u934.png"/>
+        <div id="u934_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Image) -->
+      <div id="u935" class="ax_default image transition notrs">
+        <img id="u935_img" class="img " src="images/turbopatent/u935.jpg"/>
+        <div id="u935_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u936" class="ax_default paragraph transition notrs">
+        <div id="u936_div" class=""></div>
+        <div id="u936_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">Context</span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">An Office Action is a rejection or request for clarification for certain aspects of a Patent Application by the US patent office (USPTO).&nbsp; Whenever an OA was received by an attorney, they had a fixed amount of time in which to respond and the first step involved the manual creation of the response shell.&nbsp; </span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;"><br></span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">This shell contained the metadata specific to the received OA, as well as a specified document structure for the different sections of the response. These sections were dynamic and depended on the rejected portions of the original patent application and included large chunks of boilerplate text.</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Group) -->
+      <div id="u937" class="ax_default" data-left="20" data-top="3908" data-width="920" data-height="295" layer-opacity="1">
+
+        <!-- Unnamed (Group) -->
+        <div id="u938" class="ax_default" data-left="506" data-top="3908" data-width="434" data-height="292" layer-opacity="1">
+
+          <!-- Unnamed (Image) -->
+          <div id="u939" class="ax_default image transition notrs">
+            <img id="u939_img" class="img " src="images/turbopatent/u939.svg"/>
+            <div id="u939_text" class="text " style="display:none; visibility: hidden">
+              <p></p>
+            </div>
+          </div>
+
+          <!-- Unnamed (Rectangle) -->
+          <div id="u940" class="ax_default label transition notrs">
+            <div id="u940_div" class=""></div>
+            <div id="u940_text" class="text ">
+              <p><span>Claims module</span></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unnamed (Group) -->
+        <div id="u941" class="ax_default" data-left="20" data-top="3908" data-width="443" data-height="295" layer-opacity="1">
+
+          <!-- Unnamed (Rectangle) -->
+          <div id="u942" class="ax_default label transition notrs">
+            <div id="u942_div" class=""></div>
+            <div id="u942_text" class="text ">
+              <p><span>Drawing module</span></p>
+            </div>
+          </div>
+
+          <!-- Unnamed (Image) -->
+          <div id="u943" class="ax_default image transition notrs">
+            <img id="u943_img" class="img " src="images/turbopatent/u943.svg"/>
+            <div id="u943_text" class="text " style="display:none; visibility: hidden">
+              <p></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Image) -->
+      <div id="u944" class="ax_default image transition notrs">
+        <img id="u944_img" class="img " src="images/turbopatent/u944.png"/>
+        <div id="u944_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u945" class="ax_default paragraph transition notrs">
+        <div id="u945_div" class=""></div>
+        <div id="u945_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">Step 3: MVP scoping and final designs</span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">Once the scoping of the features to be included in an MVP release and subsequent releases were understood, work could begin on the final designs. I created a Prototype to test with users and demonstrate the desired interactions to the development team. Small adjustments were made to the designs based on user feedback and development work began.</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u946" class="ax_default label transition notrs">
+        <div id="u946_div" class=""></div>
+        <div id="u946_text" class="text ">
+          <p><span>The Shell-builder module</span></p><p><span><br></span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Line) -->
+      <div id="u947" class="ax_default line transition notrs">
+        <svg data="images/dan_shank_ux_portfolio/u16.svg" id="u947_img" class="img generatedImage">
+
+  <g transform="matrix(1 0 0 1 0 -238 )">
+    <path d="M 0 0.5  L 960 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(190, 197, 210, 0.4980392156862745)" fill="none" transform="matrix(1 0 0 1 0 238 )" class="stroke" />
+  </g>
+        </svg>
+        <div id="u947_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u948" class="ax_default label transition notrs">
+        <div id="u948_div" class=""></div>
+        <div id="u948_text" class="text ">
+          <p><span>TurboPatent</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Line) -->
+      <div id="u949" class="ax_default line transition notrs">
+        <svg data="images/dan_shank_ux_portfolio/u16.svg" id="u949_img" class="img generatedImage">
+
+  <g transform="matrix(1 0 0 1 0 -238 )">
+    <path d="M 0 0.5  L 960 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(190, 197, 210, 0.4980392156862745)" fill="none" transform="matrix(1 0 0 1 0 238 )" class="stroke" />
+  </g>
+        </svg>
+        <div id="u949_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u950" class="ax_default paragraph transition notrs">
+        <div id="u950_div" class=""></div>
+        <div id="u950_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">Step 1: Understanding the current workflow</span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">The first step was to understand the workflow associated with an Office Action for attorneys. This involved conversations with both in-house subject matter experts as well as with current and prospective customers.</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u951" class="ax_default paragraph transition notrs">
+        <div id="u951_div" class=""></div>
+        <div id="u951_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">Step 2: Ideation</span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">We then discussed a proposed new user flow and sketched out a few wireframes according to our current information architecture.</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Group) -->
+      <div id="u952" class="ax_default" data-left="75" data-top="450" data-width="809" data-height="649" layer-opacity="1">
+
+        <!-- Unnamed (Image) -->
+        <div id="u953" class="ax_default image transition notrs">
+          <img id="u953_img" class="img " src="images/turbopatent/u953.png"/>
+          <div id="u953_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Image) -->
+        <div id="u954" class="ax_default image transition notrs">
+          <img id="u954_img" class="img " src="images/turbopatent/u954.jpg"/>
+          <div id="u954_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Rectangle) -->
+        <div id="u955" class="ax_default box_2 transition notrs">
+          <div id="u955_div" class=""></div>
+          <div id="u955_text" class="text ">
+            <p><span>View Prototype</span></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u956" class="ax_default paragraph transition notrs">
+        <div id="u956_div" class=""></div>
+        <div id="u956_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">Step 4: Development</span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">Development begin on the module and significant process was made but before the MVP could be completed, business priorities changed and the project was shelved.&nbsp; Later on the project was returned to but the design was changed to be less interactive and more &quot;black box&quot; focused.</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u957" class="ax_default paragraph transition notrs">
+        <div id="u957_div" class=""></div>
+        <div id="u957_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">My Roles</span></p><p><span style="font-family:'Avenir-Light', 'Avenir Light', 'Avenir Book', 'Avenir', sans-serif;font-weight:200;">UX Designer, Product Manager, User Researcher, Programmer (CSS/HTML)</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u958" class="ax_default shape transition notrs" selectiongroup="nav">
+        <div id="u958_div" class=""></div>
+        <div id="u958_text" class="text ">
+          <p><span>View sample Office Action response</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u959" class="ax_default label transition notrs">
+        <div id="u959_div" class=""></div>
+        <div id="u959_text" class="text ">
+          <p><span>Other modules within TurboPatent</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Line) -->
+      <div id="u960" class="ax_default line transition notrs">
+        <svg data="images/dan_shank_ux_portfolio/u16.svg" id="u960_img" class="img generatedImage">
+
+  <g transform="matrix(1 0 0 1 0 -238 )">
+    <path d="M 0 0.5  L 960 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(190, 197, 210, 0.4980392156862745)" fill="none" transform="matrix(1 0 0 1 0 238 )" class="stroke" />
+  </g>
+        </svg>
+        <div id="u960_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Hot spot) -->
+      <div id="u961" class="ax_default">
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u962" class="ax_default box_2 transition notrs">
+        <div id="u962_div" class=""></div>
+        <div id="u962_text" class="text ">
+          <p><span>View Prototype</span></p>
+        </div>
+      </div>
+    </div>
+    <script src="resources/scripts/axure/ios.js"></script>
+  </body>
+</html>

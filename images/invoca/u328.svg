@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="48px" height="45px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="BGPattern" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+    <mask fill="white" id="Clip8">
+      <path d="M 0 5  L 4 0  L 8 5  L 0 5  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g transform="matrix(1 0 0 1 -244 -47 )">
+    <path d="M 0 5  L 4 0  L 8 5  L 0 5  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 0.9490196078431372)" stroke="none" transform="matrix(1 0 0 1 264 65 )" class="fill" />
+    <path d="M 0 5  L 4 0  L 8 5  L 0 5  Z " stroke-width="2" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0.9490196078431372)" fill="none" transform="matrix(1 0 0 1 264 65 )" class="stroke" mask="url(#Clip8)" />
+  </g>
+  <style>svg { filter: drop-shadow(0px 2px 10px rgba(137, 146, 168, 0.4980392156862745)); }</style>
+</svg>

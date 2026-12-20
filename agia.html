@@ -1,0 +1,505 @@
+﻿<!DOCTYPE html>
+<html>
+  <head>
+    <title>AGIA</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <link href="resources/css/axure_rp_page.css" type="text/css" rel="stylesheet"/>
+    <link href="data/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="files/agia/styles.css" type="text/css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+    <style type="text/css">
+@font-face {
+font-family: 'DINPro-Regular';
+src: url('http://danshank.com/fonts/DINPro-Regular.eot');
+src: local('☺'), url('http://danshank.com/fonts/DINPro-Regular.woff') format('woff'), url('http://danshank.com/fonts/DINPro-Regular.ttf') format('truetype'), url('http://danshank.com/fonts/DINPro-Regular.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'DINPro-Medium';
+src: url('http://danshank.com/fonts/DINPro-Medium.eot');
+src: local('☺'), url('http://danshank.com/fonts/DINPro-Medium.woff') format('woff'), url('http://danshank.com/fonts/DINPro-Medium.ttf') format('truetype'), url('http://danshank.com/fonts/DINPro-Light.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'DINPro-Light';
+src: url('http://danshank.com/fonts/DINPro-Light.eot');
+src: local('☺'), url('http://danshank.com/fonts/DINPro-Light.woff') format('woff'), url('http://danshank.com/fonts/DINPro-Light.ttf') format('truetype'), url('http://danshank.com/fonts/DINPro-Light.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <link href="https://use.fontawesome.com/releases/v5.5.0/css/all.css" type="text/css" rel="stylesheet"/>
+    <style type="text/css">
+@font-face {
+font-family: 'ProximaNova-Reg';
+src: url('http://danshank.com/fonts/ProximaNova-Reg.eot');
+src: local('☺'), url('http://danshank.com/fonts/ProximaNova-Reg.woff') format('woff'), url('http://danshank.com/fonts/ProximaNova-Reg.ttf') format('truetype'), url('http://danshank.com/fonts/ProximaNova-Reg.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'ProximaNova-Sbold';
+src: url('http://danshank.com/fonts/ProximaNova-Sbold.eot');
+src: local('☺'), url('http://danshank.com/fonts/ProximaNova-Sbold.woff') format('woff'), url('http://danshank.com/fonts/ProximaNova-Sbold.ttf') format('truetype'), url('http://danshank.com/fonts/ProximaNova-Sbold.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <style type="text/css">
+@font-face {
+font-family: 'ProximaNova-RegIt';
+src: url('http://danshank.com/fonts/ProximaNova-RegIt.eot');
+src: local('☺'), url('http://danshank.com/fonts/ProximaNova-RegIt.woff') format('woff'), url('http://danshank.com/fonts/ProximaNova-RegIt.ttf') format('truetype'), url('http://danshank.com/fonts/ProximaNova-RegIt.svg') format('svg');
+font-weight: normal;
+font-style: normal;
+}
+    </style>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" type="text/css" rel="stylesheet"/>
+    <style type="text/css">
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-BookOblique.eot');
+  src: url('http://danshank.com/fonts/Avenir-BookOblique.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-BookOblique.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-BookOblique.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-BookOblique.svg#Avenir-BookOblique') format('svg');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-Heavy.eot');
+  src: url('http://danshank.com/fonts/Avenir-Heavy.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-Heavy.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-Heavy.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-Heavy.svg#Avenir-Heavy') format('svg');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-HeavyOblique.eot');
+  src: url('http://danshank.com/fonts/Avenir-HeavyOblique.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-HeavyOblique.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-HeavyOblique.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-HeavyOblique.svg#Avenir-HeavyOblique') format('svg');
+  font-weight: bold;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Avenir';
+  src: url('http://danshank.com/fonts/Avenir-Book.eot');
+  src: url('http://danshank.com/fonts/Avenir-Book.eot?#iefix') format('embedded-opentype'),
+  url('http://danshank.com/fonts/Avenir-Book.woff2') format('woff2'),
+  url('http://danshank.com/fonts/Avenir-Book.woff') format('woff'),
+  url('http://danshank.com/fonts/Avenir-Book.svg#Avenir-Book') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+    </style>
+    <script src="resources/scripts/jquery-3.7.1.min.js"></script>
+    <script src="resources/scripts/axure/axQuery.js"></script>
+    <script src="resources/scripts/axure/globals.js"></script>
+    <script src="resources/scripts/axutils.js"></script>
+    <script src="resources/scripts/axure/annotation.js"></script>
+    <script src="resources/scripts/axure/axQuery.std.js"></script>
+    <script src="resources/scripts/axure/doc.js"></script>
+    <script src="resources/scripts/messagecenter.js"></script>
+    <script src="resources/scripts/axure/events.js"></script>
+    <script src="resources/scripts/axure/recording.js"></script>
+    <script src="resources/scripts/axure/action.js"></script>
+    <script src="resources/scripts/axure/expr.js"></script>
+    <script src="resources/scripts/axure/geometry.js"></script>
+    <script src="resources/scripts/axure/flyout.js"></script>
+    <script src="resources/scripts/axure/model.js"></script>
+    <script src="resources/scripts/axure/repeater.js"></script>
+    <script src="resources/scripts/axure/sto.js"></script>
+    <script src="resources/scripts/axure/utils.temp.js"></script>
+    <script src="resources/scripts/axure/variables.js"></script>
+    <script src="resources/scripts/axure/drag.js"></script>
+    <script src="resources/scripts/axure/move.js"></script>
+    <script src="resources/scripts/axure/visibility.js"></script>
+    <script src="resources/scripts/axure/style.js"></script>
+    <script src="resources/scripts/axure/adaptive.js"></script>
+    <script src="resources/scripts/axure/tree.js"></script>
+    <script src="resources/scripts/axure/init.temp.js"></script>
+    <script src="resources/scripts/axure/legacy.js"></script>
+    <script src="resources/scripts/axure/viewer.js"></script>
+    <script src="resources/scripts/axure/math.js"></script>
+    <script src="resources/scripts/axure/jquery.nicescroll.min.js"></script>
+    <script src="data/document.js"></script>
+    <script src="files/agia/data.js"></script>
+    <script type="text/javascript">
+      $axure.utils.getTransparentGifPath = function() { return 'resources/images/transparent.gif'; };
+      $axure.utils.getOtherPath = function() { return 'resources/Other.html'; };
+      $axure.utils.getReloadPath = function() { return 'resources/reload.html'; };
+    </script>
+  </head>
+  <body>
+    <div id="base" class="">
+
+      <!-- Unnamed (Header) -->
+      <div id="u202" class="nopointer  ax_default">
+
+        <!-- Intro (Dynamic panel) -->
+        <div id="u203" class="ax_default" data-label="Intro">
+          <div id="u203_state0" class="panel_state" data-label="State1" style="">
+            <div id="u203_state0_content" class="panel_state_content">
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u204" class="ax_default label transition notrs">
+                <div id="u204_div" class=""></div>
+                <div id="u204_text" class="text ">
+                  <p><span style="color:#3399CC;">Dan Shank</span><span style="color:#15243E;">, a Product Designer jack-of-all-trades</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u205" class="ax_default shape transition notrs" selectiongroup="u202nav">
+                <div id="u205_div" class=""></div>
+                <div id="u205_text" class="text ">
+                  <p><span>Projects</span></p>
+                </div>
+              </div>
+
+              <!-- about (Rectangle) -->
+              <div id="u206" class="ax_default shape transition notrs" data-label="about" selectiongroup="u202nav">
+                <div id="u206_div" class=""></div>
+                <div id="u206_text" class="text ">
+                  <p><span>About me</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u207" class="ax_default shape transition notrs" selectiongroup="u202nav">
+                <div id="u207_div" class=""></div>
+                <div id="u207_text" class="text ">
+                  <p><span>Resume</span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Unnamed (Contact) -->
+        <div id="u208" class="nopointer  ax_default">
+
+          <!-- footer (Group) -->
+          <div id="u209" class="ax_default" data-label="footer" data-left="769" data-top="31" data-width="0" data-height="0" layer-opacity="1">
+
+            <!-- contact bar (Dynamic panel) -->
+            <div id="u210" class="ax_default" data-label="contact bar">
+              <div id="u210_state0" class="panel_state" data-label="State1" style="">
+                <div id="u210_state0_content" class="panel_state_content">
+
+                  <!-- Unnamed (Group) -->
+                  <div id="u211" class="ax_default" data-left="0" data-top="0" data-width="161" data-height="30" layer-opacity="1">
+
+                    <!-- email (Rectangle) -->
+                    <div id="u212" class="ax_default paragraph transition notrs" data-label="email">
+                      <div id="u212_div" class=""></div>
+                      <div id="u212_text" class="text ">
+                        <p><span>dan@danshank.com</span></p>
+                      </div>
+                    </div>
+
+                    <!-- email icon (Rectangle) -->
+                    <div id="u213" class="ax_default fontawesome transition notrs" data-label="email icon">
+                      <div id="u213_div" class=""></div>
+                      <div id="u213_text" class="text ">
+                        <p><span>mail_outline</span></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Unnamed (Group) -->
+                  <div id="u214" class="ax_default" data-left="7" data-top="37" data-width="125" data-height="19" layer-opacity="1">
+
+                    <!-- linkedin (Rectangle) -->
+                    <div id="u215" class="ax_default paragraph transition notrs" data-label="linkedin">
+                      <div id="u215_div" class=""></div>
+                      <div id="u215_text" class="text ">
+                        <p><span>LinkedIn Profile</span></p>
+                      </div>
+                    </div>
+
+                    <!-- Unnamed (Shape) -->
+                    <div id="u216" class="ax_default icon transition notrs">
+                      <svg data="images/dan_shank_ux_portfolio/u53.svg" id="u216_img" class="img generatedImage">
+
+  <defs>
+    <pattern id="u216_img_bgp" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+    <mask fill="white" id="u216_img_cl2">
+      <path d="M 2.77734375 6.937499999999993  L 2.77734375 15.070312500000007  L 5.484375 15.070312500000007  L 5.484375 6.937499999999993  L 2.77734375 6.937499999999993  Z M 5.23828125 5.431640625  C 5.51953125 5.162109374999993  5.66015625 4.828124999999993  5.66015625 4.4296875  C 5.652343749999991 4.023437499999998  5.511718749999991 3.6874999999999956  5.23828125 3.4218749999999933  C 4.964843750000009 3.1562499999999907  4.601562499999996 3.0234375  4.1484375 3.0234375  C 3.6953125000000044 3.0234375  3.3261718750000044 3.1562499999999907  3.041015625 3.4218749999999933  C 2.7558593749999956 3.6874999999999956  2.6132812500000138 4.023437499999998  2.6132812500000138 4.4296875  C 2.6132812500000138 4.828124999999993  2.7519531249999907 5.162109374999993  3.0292968749999862 5.431640625  C 3.3066406249999813 5.701171875000007  3.6679687500000138 5.8359375  4.11328125 5.8359375  L 4.125000000000014 5.8359375  C 4.585937500000019 5.8359375  4.95703125 5.701171875000007  5.23828125 5.431640625  Z M 12.515625 10.72265625  L 12.515625 15.070312500000007  L 15.22265625 15.070312500000007  L 15.22265625 10.40625  C 15.22265625 9.203124999999991  14.937499999999995 8.292968749999996  14.367187499999986 7.675781249999993  C 13.796875000000018 7.058593749999991  13.04296875 6.75  12.105468750000014 6.75  C 11.042968750000005 6.75  10.226562499999995 7.20703125  9.656249999999986 8.12109375  L 9.679687500000014 8.12109375  L 9.679687500000014 6.937499999999993  L 6.972656250000013 6.937499999999993  C 6.99609375 7.453125  6.99609375 10.164062500000005  6.972656250000013 15.070312500000007  L 9.679687500000014 15.070312500000007  L 9.679687500000014 10.523437499999993  C 9.679687500000014 10.226562499999995  9.707031250000005 10.007812500000007  9.761718749999986 9.867187500000007  C 9.87890625 9.593749999999995  10.0546875 9.361328124999991  10.289062499999986 9.169921874999993  C 10.523437500000014 8.978515624999996  10.812499999999982 8.882812500000007  11.156250000000014 8.882812500000007  C 12.062500000000005 8.882812500000007  12.515625 9.496093750000005  12.515625 10.72265625  Z M 17.009765625000014 0.9902343750000068  C 17.669921875000004 1.6503906249999978  18 2.445312500000002  18 3.375  L 18 14.625  C 18 15.554687499999998  17.669921875000004 16.349609375  17.009765625000014 17.009765624999993  C 16.349609374999982 17.669921875000004  15.554687500000018 18  14.625 18  L 3.375 18  C 2.4453124999999813 18  1.6503906250000182 17.669921875000004  0.9902343749999863 17.009765624999993  C 0.33007812499999545 16.349609375  0 15.554687499999998  0 14.625  L 0 3.375  C 0 2.445312500000002  0.33007812499999545 1.6503906249999978  0.9902343749999863 0.9902343750000068  C 1.6503906250000182 0.33007812499999545  2.4453124999999813 0  3.375 0  L 14.625 0  C 15.554687500000018 0  16.349609374999982 0.33007812499999545  17.009765625000014 0.9902343750000068  Z " fill-rule="evenodd" />
+    </mask>
+  </defs>
+  <g transform="matrix(1 0 0 1 -7 -37 )">
+    <path d="M 2.77734375 6.937499999999993  L 2.77734375 15.070312500000007  L 5.484375 15.070312500000007  L 5.484375 6.937499999999993  L 2.77734375 6.937499999999993  Z M 5.23828125 5.431640625  C 5.51953125 5.162109374999993  5.66015625 4.828124999999993  5.66015625 4.4296875  C 5.652343749999991 4.023437499999998  5.511718749999991 3.6874999999999956  5.23828125 3.4218749999999933  C 4.964843750000009 3.1562499999999907  4.601562499999996 3.0234375  4.1484375 3.0234375  C 3.6953125000000044 3.0234375  3.3261718750000044 3.1562499999999907  3.041015625 3.4218749999999933  C 2.7558593749999956 3.6874999999999956  2.6132812500000138 4.023437499999998  2.6132812500000138 4.4296875  C 2.6132812500000138 4.828124999999993  2.7519531249999907 5.162109374999993  3.0292968749999862 5.431640625  C 3.3066406249999813 5.701171875000007  3.6679687500000138 5.8359375  4.11328125 5.8359375  L 4.125000000000014 5.8359375  C 4.585937500000019 5.8359375  4.95703125 5.701171875000007  5.23828125 5.431640625  Z M 12.515625 10.72265625  L 12.515625 15.070312500000007  L 15.22265625 15.070312500000007  L 15.22265625 10.40625  C 15.22265625 9.203124999999991  14.937499999999995 8.292968749999996  14.367187499999986 7.675781249999993  C 13.796875000000018 7.058593749999991  13.04296875 6.75  12.105468750000014 6.75  C 11.042968750000005 6.75  10.226562499999995 7.20703125  9.656249999999986 8.12109375  L 9.679687500000014 8.12109375  L 9.679687500000014 6.937499999999993  L 6.972656250000013 6.937499999999993  C 6.99609375 7.453125  6.99609375 10.164062500000005  6.972656250000013 15.070312500000007  L 9.679687500000014 15.070312500000007  L 9.679687500000014 10.523437499999993  C 9.679687500000014 10.226562499999995  9.707031250000005 10.007812500000007  9.761718749999986 9.867187500000007  C 9.87890625 9.593749999999995  10.0546875 9.361328124999991  10.289062499999986 9.169921874999993  C 10.523437500000014 8.978515624999996  10.812499999999982 8.882812500000007  11.156250000000014 8.882812500000007  C 12.062500000000005 8.882812500000007  12.515625 9.496093750000005  12.515625 10.72265625  Z M 17.009765625000014 0.9902343750000068  C 17.669921875000004 1.6503906249999978  18 2.445312500000002  18 3.375  L 18 14.625  C 18 15.554687499999998  17.669921875000004 16.349609375  17.009765625000014 17.009765624999993  C 16.349609374999982 17.669921875000004  15.554687500000018 18  14.625 18  L 3.375 18  C 2.4453124999999813 18  1.6503906250000182 17.669921875000004  0.9902343749999863 17.009765624999993  C 0.33007812499999545 16.349609375  0 15.554687499999998  0 14.625  L 0 3.375  C 0 2.445312500000002  0.33007812499999545 1.6503906249999978  0.9902343749999863 0.9902343750000068  C 1.6503906250000182 0.33007812499999545  2.4453124999999813 0  3.375 0  L 14.625 0  C 15.554687500000018 0  16.349609374999982 0.33007812499999545  17.009765625000014 0.9902343750000068  Z " fill-rule="nonzero" fill="rgba(137, 146, 168, 1)" stroke="none" transform="matrix(1 0 0 1 7 37 )" class="fill" />
+    <path d="M 2.77734375 6.937499999999993  L 2.77734375 15.070312500000007  L 5.484375 15.070312500000007  L 5.484375 6.937499999999993  L 2.77734375 6.937499999999993  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u216_img_cl2)" />
+    <path d="M 5.23828125 5.431640625  C 5.51953125 5.162109374999993  5.66015625 4.828124999999993  5.66015625 4.4296875  C 5.652343749999991 4.023437499999998  5.511718749999991 3.6874999999999956  5.23828125 3.4218749999999933  C 4.964843750000009 3.1562499999999907  4.601562499999996 3.0234375  4.1484375 3.0234375  C 3.6953125000000044 3.0234375  3.3261718750000044 3.1562499999999907  3.041015625 3.4218749999999933  C 2.7558593749999956 3.6874999999999956  2.6132812500000138 4.023437499999998  2.6132812500000138 4.4296875  C 2.6132812500000138 4.828124999999993  2.7519531249999907 5.162109374999993  3.0292968749999862 5.431640625  C 3.3066406249999813 5.701171875000007  3.6679687500000138 5.8359375  4.11328125 5.8359375  L 4.125000000000014 5.8359375  C 4.585937500000019 5.8359375  4.95703125 5.701171875000007  5.23828125 5.431640625  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u216_img_cl2)" />
+    <path d="M 12.515625 10.72265625  L 12.515625 15.070312500000007  L 15.22265625 15.070312500000007  L 15.22265625 10.40625  C 15.22265625 9.203124999999991  14.937499999999995 8.292968749999996  14.367187499999986 7.675781249999993  C 13.796875000000018 7.058593749999991  13.04296875 6.75  12.105468750000014 6.75  C 11.042968750000005 6.75  10.226562499999995 7.20703125  9.656249999999986 8.12109375  L 9.679687500000014 8.12109375  L 9.679687500000014 6.937499999999993  L 6.972656250000013 6.937499999999993  C 6.99609375 7.453125  6.99609375 10.164062500000005  6.972656250000013 15.070312500000007  L 9.679687500000014 15.070312500000007  L 9.679687500000014 10.523437499999993  C 9.679687500000014 10.226562499999995  9.707031250000005 10.007812500000007  9.761718749999986 9.867187500000007  C 9.87890625 9.593749999999995  10.0546875 9.361328124999991  10.289062499999986 9.169921874999993  C 10.523437500000014 8.978515624999996  10.812499999999982 8.882812500000007  11.156250000000014 8.882812500000007  C 12.062500000000005 8.882812500000007  12.515625 9.496093750000005  12.515625 10.72265625  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u216_img_cl2)" />
+    <path d="M 17.009765625000014 0.9902343750000068  C 17.669921875000004 1.6503906249999978  18 2.445312500000002  18 3.375  L 18 14.625  C 18 15.554687499999998  17.669921875000004 16.349609375  17.009765625000014 17.009765624999993  C 16.349609374999982 17.669921875000004  15.554687500000018 18  14.625 18  L 3.375 18  C 2.4453124999999813 18  1.6503906250000182 17.669921875000004  0.9902343749999863 17.009765624999993  C 0.33007812499999545 16.349609375  0 15.554687499999998  0 14.625  L 0 3.375  C 0 2.445312500000002  0.33007812499999545 1.6503906249999978  0.9902343749999863 0.9902343750000068  C 1.6503906250000182 0.33007812499999545  2.4453124999999813 0  3.375 0  L 14.625 0  C 15.554687500000018 0  16.349609374999982 0.33007812499999545  17.009765625000014 0.9902343750000068  Z " stroke-width="0" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 7 37 )" class="stroke" mask="url(#u216_img_cl2)" />
+  </g>
+                      </svg>
+                      <div id="u216_text" class="text " style="display:none; visibility: hidden">
+                        <p></p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Unnamed (Group) -->
+                  <div id="u217" class="ax_default" data-left="0" data-top="71" data-width="150" data-height="30" layer-opacity="1">
+
+                    <!-- email (Rectangle) -->
+                    <div id="u218" class="ax_default paragraph transition notrs" data-label="email">
+                      <div id="u218_div" class=""></div>
+                      <div id="u218_text" class="text ">
+                        <p><span>Santa Barbara, CA</span></p>
+                      </div>
+                    </div>
+
+                    <!-- email icon (Rectangle) -->
+                    <div id="u219" class="ax_default fontawesome transition notrs" data-label="email icon">
+                      <div id="u219_div" class=""></div>
+                      <div id="u219_text" class="text ">
+                        <p><span>location_on</span></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Group) -->
+      <div id="u220" class="ax_default" data-left="0" data-top="0" data-width="0" data-height="0" layer-opacity="1">
+      </div>
+
+      <!-- work (Hot spot) -->
+      <div id="u221" class="ax_default" data-label="work">
+      </div>
+
+      <!-- top (Hot spot) -->
+      <div id="u222" class="ax_default" data-label="top">
+      </div>
+
+      <!-- hamburger menu (Dynamic panel) -->
+      <div id="u223" class="ax_default ax_default_hidden" data-label="hamburger menu" style="display:none; visibility: hidden">
+        <div id="u223_state0" class="panel_state" data-label="State1" style="">
+          <div id="u223_state0_content" class="panel_state_content">
+
+            <!-- nav buttons (Group) -->
+            <div id="u224" class="ax_default ax_default_hidden" data-label="nav buttons" style="display:none; visibility: hidden" data-left="0" data-top="43" data-width="84" data-height="148" layer-opacity="1">
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u225" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u225_div" class=""></div>
+                <div id="u225_text" class="text ">
+                  <p><span>Work</span></p>
+                </div>
+              </div>
+
+              <!-- about (Rectangle) -->
+              <div id="u226" class="ax_default shape transition notrs" data-label="about" selectiongroup="nav">
+                <div id="u226_div" class=""></div>
+                <div id="u226_text" class="text ">
+                  <p><span>About me</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u227" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u227_div" class=""></div>
+                <div id="u227_text" class="text ">
+                  <p><span>Contact</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u228" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u228_div" class=""></div>
+                <div id="u228_text" class="text ">
+                  <p><span>Resume</span></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u229" class="ax_default shape transition notrs" selectiongroup="nav">
+                <div id="u229_div" class=""></div>
+                <div id="u229_text" class="text ">
+                  <p><span>Top</span></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Unnamed (Group) -->
+            <div id="u230" class="ax_default" data-left="0" data-top="0" data-width="36" data-height="36" layer-opacity="0.5">
+
+              <!-- Unnamed (Rectangle) -->
+              <div id="u231" class="ax_default box_1 transition notrs">
+                <div id="u231_div" class=""></div>
+                <div id="u231_text" class="text " style="display:none; visibility: hidden">
+                  <p></p>
+                </div>
+              </div>
+
+              <!-- Unnamed (Image) -->
+              <div id="u232" class="ax_default image transition notrs">
+                <img id="u232_img" class="img " src="images/hg/u148.png"/>
+                <div id="u232_text" class="text " style="display:none; visibility: hidden">
+                  <p></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Back to projects) -->
+      <div id="u233" class="nopointer  ax_default">
+
+        <!-- back to projects (Dynamic panel) -->
+        <div id="u234" class="ax_default" data-label="back to projects">
+          <div id="u234_state0" class="panel_state" data-label="State1" style="">
+            <div id="u234_state0_content" class="panel_state_content">
+
+              <!-- Unnamed (Image) -->
+              <div id="u235" class="ax_default image transition notrs">
+                <img id="u235_img" class="img " src="images/dan_shank_ux_portfolio/u82.png"/>
+                <div id="u235_text" class="text " style="display:none; visibility: hidden">
+                  <p></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Image) -->
+      <div id="u236" class="ax_default image transition notrs">
+        <img id="u236_img" class="img " src="images/agia/u236.png"/>
+        <div id="u236_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Group) -->
+      <div id="u237" class="ax_default" data-left="-45" data-top="690" data-width="699" data-height="612" layer-opacity="1">
+
+        <!-- Unnamed (Image) -->
+        <div id="u238" class="ax_default image transition notrs">
+          <img id="u238_img" class="img " src="images/agia/u238.png"/>
+          <div id="u238_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Image) -->
+        <div id="u239" class="ax_default image transition notrs">
+          <img id="u239_img" class="img " src="images/agia/u239.png"/>
+          <div id="u239_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Image) -->
+        <div id="u240" class="ax_default image transition notrs">
+          <img id="u240_img" class="img " src="images/agia/u240.png"/>
+          <div id="u240_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+
+        <!-- Unnamed (Rectangle) -->
+        <div id="u241" class="ax_default box_2 transition notrs">
+          <div id="u241_div" class=""></div>
+          <div id="u241_text" class="text " style="display:none; visibility: hidden">
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Unnamed (Image) -->
+      <div id="u242" class="ax_default image transition notrs">
+        <img id="u242_img" class="img " src="images/agia/u242.svg"/>
+        <div id="u242_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u243" class="ax_default label transition notrs">
+        <div id="u243_div" class=""></div>
+        <div id="u243_text" class="text ">
+          <p><span>AGIA MyAccount Portal</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Line) -->
+      <div id="u244" class="ax_default line transition notrs">
+        <svg data="images/dan_shank_ux_portfolio/u16.svg" id="u244_img" class="img generatedImage">
+
+  <g transform="matrix(1 0 0 1 0 -238 )">
+    <path d="M 0 0.5  L 960 0.5  " stroke-width="1" stroke-dasharray="0" stroke="rgba(190, 197, 210, 0.4980392156862745)" fill="none" transform="matrix(1 0 0 1 0 238 )" class="stroke" />
+  </g>
+        </svg>
+        <div id="u244_text" class="text " style="display:none; visibility: hidden">
+          <p></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u245" class="ax_default paragraph transition notrs">
+        <div id="u245_div" class=""></div>
+        <div id="u245_text" class="text ">
+          <p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">The Project </span></p><p><span style="font-family:&quot;Avenir-Light&quot;, &quot;Avenir Light&quot;, &quot;Avenir Book&quot;, &quot;Avenir&quot;, sans-serif;font-weight:200;">The goal for the project was to redesign of the existing MyAccount portal due to many usability and performance issues with the previous design.&nbsp; I was initially brought in as a UX Design consultant but was hired halfway through the project as the primary UX Designer.</span></p><p><span style="font-family:&quot;Avenir-Light&quot;, &quot;Avenir Light&quot;, &quot;Avenir Book&quot;, &quot;Avenir&quot;, sans-serif;font-weight:200;"><br></span></p><p><span style="font-family:'Avenir';font-weight:bold;font-style:normal;">Summary of work</span></p><ul><li style=""><span style="font-family:&quot;Avenir-Light&quot;, &quot;Avenir Light&quot;, &quot;Avenir Book&quot;, &quot;Avenir&quot;, sans-serif;font-weight:200;">Wrote several UX Review reports for initial set of wireframes and mockups created by a third party vendor.</span></li><li style=""><span style="font-family:&quot;Avenir-Light&quot;, &quot;Avenir Light&quot;, &quot;Avenir Book&quot;, &quot;Avenir&quot;, sans-serif;font-weight:200;">Created high fidelity prototype for mobile and desktop designs based on provided requirements.</span></li><li style=""><span style="font-family:&quot;Avenir-Light&quot;, &quot;Avenir Light&quot;, &quot;Avenir Book&quot;, &quot;Avenir&quot;, sans-serif;font-weight:200;">Created a style guide for development support.</span></li><li style=""><span style="font-family:&quot;Avenir-Light&quot;, &quot;Avenir Light&quot;, &quot;Avenir Book&quot;, &quot;Avenir&quot;, sans-serif;font-weight:200;">Conducted several formal usability tests with customers and presented a learnings report to stakeholders as well as recommended design changes based on findings.</span></li><li style=""><span style="font-family:&quot;Avenir-Light&quot;, &quot;Avenir Light&quot;, &quot;Avenir Book&quot;, &quot;Avenir&quot;, sans-serif;font-weight:200;">Provided design feedback for work-in-progress implementations of designs.</span></li></ul>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u246" class="ax_default box_2 transition notrs">
+        <div id="u246_div" class=""></div>
+        <div id="u246_text" class="text ">
+          <p><span>View Style Guide</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u247" class="ax_default box_2 transition notrs">
+        <div id="u247_div" class=""></div>
+        <div id="u247_text" class="text ">
+          <p><span>View Desktop Prototype</span></p>
+        </div>
+      </div>
+
+      <!-- Unnamed (Rectangle) -->
+      <div id="u248" class="ax_default box_2 transition notrs">
+        <div id="u248_div" class=""></div>
+        <div id="u248_text" class="text ">
+          <p><span>View Mobile Prototype</span></p>
+        </div>
+      </div>
+
+      <!-- buffer (Hot spot) -->
+      <div id="u249" class="ax_default" data-label="buffer">
+      </div>
+    </div>
+    <script src="resources/scripts/axure/ios.js"></script>
+  </body>
+</html>
