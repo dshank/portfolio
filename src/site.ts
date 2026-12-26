@@ -11,5 +11,6 @@ export const oldSite = {
   invoca: 'https://danshank.com/invoca.html',
   agia: 'https://danshank.com/agia.html',
   turbopatent: 'https://danshank.com/turbopatent.html',
+  escrow: 'https://danshank.com/escrow.html',
   cribbage: 'https://danshank.com/cribbage.html',
 };

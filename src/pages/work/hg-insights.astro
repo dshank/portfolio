@@ -6,6 +6,7 @@ import hero from '../../assets/hg/top-technologies.png';
 import whiteboard from '../../assets/hg/whiteboard-sketch.png';
 import wireframes from '../../assets/hg/navigation-wireframes.png';
 import flow from '../../assets/hg/user-flow.png';
+import matrix from '../../assets/hg/research-matrix.png';
 import categories from '../../assets/hg/choose-categories.png';
 import ranges from '../../assets/hg/custom-employee-ranges.png';
 import custom from '../../assets/hg/custom-spend-category.png';
@@ -18,16 +19,6 @@ import combined from '../../assets/hg/combined-report.png';
 const prototype =
   'https://www.figma.com/proto/IPqNw13w5cX2PcJAMWP28Z/HG-Insights?page-id=3369%3A0&node-id=4795%3A0&viewport=722%2C-354%2C0.11993912607431412&scaling=contain&starting-point-node-id=4795%3A0';
 
-// Counted from the original research table: how many of the 12 participants raised each theme.
-const people = 12;
-const themes: [string, number][] = [
-  ['Let me personalize the market: categories, ranges, regions', 10],
-  ['The flow, filters and walkthrough are not intuitive', 6],
-  ['The spend and product categories are confusing', 6],
-  ['Show me the whitespace in the market', 4],
-  ['Show me the top vendors without making me enter them', 4],
-  ['Show me vendor market share by IT spend', 3],
-];
 const half = '(min-width: 800px) 570px, 92vw';
 ---
 
@@ -100,15 +91,7 @@ const half = '(min-width: 800px) 570px, 92vw';
           <p>I captured what we learned from interviews and design feedback sessions in Miro, then summarized and tracked it in Jira. Personalization was the clearest theme.</p>
         </div>
       </div>
-      <table class="bars">
-        <caption>Participants who raised each theme, out of {people}. The six most common themes are shown.</caption>
-        <thead class="sr"><tr><th scope="col">Theme</th><th scope="col">Participants</th></tr></thead>
-        <tbody>
-          {themes.map(([name, n], i) => (
-            <tr class:list={{ top: i === 0 }}><th scope="row">{name}</th><td><span class="bar" style={`width:${(n / people) * 100}%`}></span><b>{n}</b></td></tr>
-          ))}
-        </tbody>
-      </table>
+      <Figure src={matrix} wide alt="Research matrix with eleven themes as rows, participants P1 to P12 as columns, and related Jira work. Personalizing the market is checked for ten participants. Unintuitive flow and confusing categories are checked for six each." caption="Themes by participant, with the related Jira work. Some internal details are covered." />
     </div></section>
 
     <section class="band"><div class="wrap">

@@ -70,9 +70,11 @@ h3 a { color: var(--navy); }
 .now dl div { border-top: 3px solid var(--navy); padding-top: 14px; }
 dt { font-weight: 700; color: var(--navy); }
 dd { margin: 4px 0 0; }
-.earlier { list-style: none; padding: 0; margin: 34px 0 0; display: grid; gap: 36px 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.earlier { list-style: none; padding: 0; margin: 34px 0 0; display: grid; gap: 36px 28px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 600px) { .earlier { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1080px) { .earlier { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .earlier img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
-.earlier li:last-child img { object-fit: contain; object-position: center; padding: 12px; }
+.earlier .fit img { object-fit: contain; object-position: center; padding: 12px; }
 .earlier h3 { margin: 16px 0 6px; font-size: 21px; }
 .about { border-top: 1px solid var(--rule); }
 .about .wrap { display: grid; gap: 30px; }
@@ -100,14 +102,7 @@ figcaption a { white-space: nowrap; }
 .questions { list-style: none; padding: 0; margin: 22px 0 0; font-size: clamp(20px, 2.2vw, 27px); line-height: 1.3; font-weight: 650; color: var(--navy); }
 .questions li { padding: 14px 0; border-top: 1px solid var(--rule); }
 .findings { background: var(--sky); }
-.bars { width: 100%; border-collapse: collapse; margin-top: 30px; }
-.bars caption { text-align: left; caption-side: bottom; font-size: 15px; padding-top: 16px; }
-.bars tbody th { text-align: left; font-weight: 500; line-height: 1.35; padding: 9px 20px 9px 0; }
-.bars td { padding: 9px 0; }
-.bars td { display: flex; align-items: center; gap: 12px; }
-.bar { display: block; height: 26px; background: var(--navy); border-radius: 0 4px 4px 0; opacity: 0.55; flex: none; max-width: calc(100% - 34px); }
-.bars .top .bar { background: var(--wood); opacity: 1; }
-.bars .top th, .bars b { font-weight: 750; }
+.findings figcaption, .findings figcaption a { color: var(--navy); }
 .next { background: #fff; border-top: 1px solid var(--rule); }
 .next a { font-size: clamp(26px, 3.6vw, 44px); font-weight: 720; color: var(--navy); }
 .prose h1 { margin-bottom: 18px; }
@@ -115,15 +110,12 @@ figcaption a { white-space: nowrap; }
 @media (max-width: 799px) {
   .wide .frame { overflow-x: auto; }
   .wide img { width: 1100px; max-width: none; }
-  .bars tr { display: block; padding-block: 6px; }
-  .bars tbody th { display: block; padding: 6px 0 2px; }
 }
 @media (min-width: 800px) {
   .split { grid-template-columns: 5fr 6fr; }
   .split.tall { grid-template-columns: 4fr 7fr; }
   .pair { grid-template-columns: 1fr 1fr; }
   .trio { grid-template-columns: repeat(3, 1fr); }
-  .bars tbody th { width: 42%; }
   .about .wrap { grid-template-columns: 260px 1fr; gap: 56px; }
 }
 @media (min-width: 900px) {
