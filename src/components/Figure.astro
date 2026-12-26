@@ -11,7 +11,7 @@ interface Props {
   wide?: boolean;
   eager?: boolean;
 }
-const { src, alt, caption, sizes = '(min-width: 1240px) 1160px, 92vw', wide = false, eager = false } = Astro.props;
+const { src, alt, caption, wide = false, sizes = `(min-width: 1240px) 1160px, (min-width: 800px) 92vw, ${wide ? '1100px' : '92vw'}`, eager = false } = Astro.props;
 const widths = [480, 800, 1200, 1600, 2320].filter((w) => w < src.width).concat(src.width);
 const full = await getImage({ src, format: 'webp' });
 ---
