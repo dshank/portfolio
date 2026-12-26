@@ -3,7 +3,7 @@ import '@fontsource-variable/figtree';
 import '../styles/global.css';
 import { Image, getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import logo from '../assets/home/logo.png';
+import logo from '../assets/home/logo-white.png';
 import defaultCard from '../assets/hg/global-market-analysis.png';
 import { link, email, linkedin } from '../site';
 
@@ -40,7 +40,7 @@ const isLive = Astro.site?.hostname === 'danshank.com';
     <header class="site-header band">
       <div class="wrap">
         <a class="brand" href={link('/')}>
-          <span class="mark"><Image src={logo} alt="" width={35} height={40} densities={[1, 2]} /></span>
+          <Image src={logo} alt="" width={35} height={40} densities={[1, 2]} />
           Dan Shank
         </a>
         <nav aria-label="Main">
