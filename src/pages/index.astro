@@ -1,0 +1,125 @@
+---
+import { Image, Picture } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { link, oldSite } from '../site';
+import market from '../assets/hg/global-market-analysis.png';
+import technologies from '../assets/hg/top-technologies.png';
+import invoca from '../assets/home/invoca-topics.png';
+import agia from '../assets/home/agia-desktop.png';
+import turbopatent from '../assets/home/turbopatent.png';
+import cribbage from '../assets/home/cribbage-board.jpg';
+import portrait from '../assets/home/dan-shank.png';
+
+const now = [
+  ['Leading designers', 'I lead and manage a team of designers spread across several product areas and applications.'],
+  ['Design system adoption', 'I managed the move to Forge, the Tyler design system, across our teams.'],
+  ['Accessibility', 'I own and improve our accessibility policies and processes.'],
+  ['Product insight', 'I own how we use Pendo for usage monitoring, customer feedback and in-app help.'],
+];
+const earlier = [
+  { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: oldSite.agia },
+  { name: 'TurboPatent', text: 'Designed tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: oldSite.turbopatent },
+  { name: 'Travel cribbage board', text: 'A folding, full-track board in maple, bubinga and walnut. One of many wood projects I build in my spare time.', img: cribbage, alt: 'Finished wooden cribbage board with rounded ends and long tracks of peg holes', href: oldSite.cribbage },
+];
+---
+
+<Base
+  title="Dan Shank | Product design leader"
+  description="Dan Shank is Director of Product Design at Tyler Technologies, Data & Insights. Case studies in data products, AI and design leadership."
+>
+  <section class="hero band">
+    <div class="wrap">
+      <div class="words">
+        <h1>I lead product design teams, and I still build.</h1>
+        <p>
+          I'm Dan Shank, Director of Product Design for the Data &amp; Insights division of Tyler Technologies. We make
+          software that helps the public sector shape, analyze and publish its data.
+        </p>
+        <p class="actions"><a class="button" href="#work">See my work</a> <a href={link('/dan_shank_resume.pdf')}>Read my resume</a></p>
+      </div>
+      <div class="shot">
+        <Picture src={market} formats={['webp']} widths={[600, 1000, 1624]} sizes="(min-width: 900px) 900px, 130vw" loading="eager" fetchpriority="high"
+          alt="Market Intelligence dashboard for HG Insights, with spend by region, a world map and spend by category" />
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="band">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <article class="feature">
+        <a class="pic" href={link('/work/hg-insights/')} tabindex="-1" aria-hidden="true">
+          <Picture src={technologies} formats={['webp']} widths={[480, 800, 1200, 1600]} sizes="(min-width: 900px) 700px, 92vw" alt="" />
+        </a>
+        <div>
+          <h3><a href={link('/work/hg-insights/')}>HG Insights: Market Intelligence</a></h3>
+          <p>
+            Sales and product leaders needed to size their markets. I led design and research from the first concept to a
+            released, revenue-generating product.
+          </p>
+          <p class="meta">Product design, user research, front-end polish</p>
+        </div>
+      </article>
+      <article class="feature flip">
+        <a class="pic" href={oldSite.invoca} tabindex="-1" aria-hidden="true">
+          <Picture src={invoca} formats={['webp']} widths={[480, 800, 1200]} sizes="(min-width: 900px) 700px, 92vw" alt="" />
+        </a>
+        <div>
+          <h3><a href={oldSite.invoca}>Invoca: Signal AI</a></h3>
+          <p>
+            Machine learning grouped phone calls by topic. Over three iterations I turned those groups into
+            something marketers could read and act on.
+          </p>
+          <p class="meta">Lead design, user research, AI product design</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="now band">
+    <div class="wrap">
+      <h2>What I do now</h2>
+      <p class="lead">I joined Tyler Technologies as Lead Product Designer in 2021 and became Director in July 2022.</p>
+      <dl>
+        {now.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Earlier work and side projects</h2>
+      <ul class="earlier">
+        {
+          earlier.map((p) => (
+            <li>
+              <div class="pic"><Picture src={p.img} alt={p.alt} formats={['webp']} widths={[400, 720]} sizes="(min-width: 800px) 370px, 92vw" /></div>
+              <h3><a href={p.href}>{p.name}</a></h3>
+              <p>{p.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="about band">
+    <div class="wrap">
+      <Image src={portrait} alt="Dan Shank smiling outdoors in a baseball cap" width={373} />
+      <div>
+        <h2>About me</h2>
+        <p>
+          I believe in a cross-disciplined approach to design. My background is a mix of computer science, quality
+          assurance, user research, product management, interaction design and woodworking. That range helps me take a more
+          holistic view of a design challenge, and makes me a more versatile teammate.
+        </p>
+        <p>
+          I love learning from the people around me. Many wonderful people have helped me become a better designer and
+          communicator, so I look for ways to do the same. I have taught software development and user-centered design at
+          Westmont College since 2019, and I organize the Santa Barbara UX Meetup.
+        </p>
+        <p>I have a master's in Human Centered Design &amp; Engineering from the University of Washington.</p>
+      </div>
+    </div>
+  </section>
+</Base>

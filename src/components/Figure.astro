@@ -1,0 +1,30 @@
+---
+import { Picture, getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+
+interface Props {
+  src: ImageMetadata;
+  alt: string;
+  caption?: string;
+  sizes?: string;
+  /** Lets very wide images scroll sideways on small screens instead of shrinking. */
+  wide?: boolean;
+  eager?: boolean;
+}
+const { src, alt, caption, sizes = '(min-width: 1240px) 1160px, 92vw', wide = false, eager = false } = Astro.props;
+const widths = [480, 800, 1200, 1600, 2320].filter((w) => w < src.width).concat(src.width);
+const full = await getImage({ src, format: 'webp' });
+---
+
+<figure class:list={{ wide }}>
+  <div class="frame" tabindex={wide ? 0 : undefined} role={wide ? 'region' : undefined} aria-label={wide ? `${caption ?? alt} (scrolls sideways)` : undefined}>
+    <Picture {src} {alt} {widths} {sizes} formats={['webp']} loading={eager ? 'eager' : 'lazy'} />
+  </div>
+  {
+    caption && (
+      <figcaption>
+        {caption} <a href={full.src}>View full size<span class="sr">: {caption}</span></a>
+      </figcaption>
+    )
+  }
+</figure>
