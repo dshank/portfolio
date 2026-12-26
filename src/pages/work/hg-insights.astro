@@ -1,0 +1,141 @@
+---
+import Base from '../../layouts/Base.astro';
+import Figure from '../../components/Figure.astro';
+import { link, oldSite } from '../../site';
+import hero from '../../assets/hg/top-technologies.png';
+import whiteboard from '../../assets/hg/whiteboard-sketch.png';
+import wireframes from '../../assets/hg/navigation-wireframes.png';
+import flow from '../../assets/hg/user-flow.png';
+import matrix from '../../assets/hg/research-matrix.png';
+import categories from '../../assets/hg/choose-categories.png';
+import ranges from '../../assets/hg/custom-employee-ranges.png';
+import custom from '../../assets/hg/custom-spend-category.png';
+import market from '../../assets/hg/global-market-analysis.png';
+import segment from '../../assets/hg/segment-analysis.png';
+import heatmap from '../../assets/hg/spend-heatmap.png';
+import share from '../../assets/hg/market-share.png';
+import combined from '../../assets/hg/combined-report.png';
+
+const prototype =
+  'https://www.figma.com/proto/IPqNw13w5cX2PcJAMWP28Z/HG-Insights?page-id=3369%3A0&node-id=4795%3A0&viewport=722%2C-354%2C0.11993912607431412&scaling=contain&starting-point-node-id=4795%3A0';
+
+const half = '(min-width: 800px) 570px, 92vw';
+---
+
+<Base
+  title="HG Insights: Market Intelligence | Dan Shank"
+  description="How Dan Shank led design and research for Market Intelligence, a market-sizing product for sales and product leaders, from concept to release."
+  card={hero}
+>
+  <article class="case">
+    <header class="case-head band">
+      <div class="wrap">
+        <p><a href={link('/#work')}>Work</a></p>
+        <h1>Helping sales leaders see the size of their market</h1>
+        <p class="lead">
+          HG Insights tells sales and marketing teams which technology companies use and what they spend on it. I led design
+          and research for Market Intelligence, which turned that data into a view of a whole market.
+        </p>
+        <dl class="summary">
+          <div><dt>Problem</dt><dd>Leaders had company-level data, but needed market-level answers for sizing, territory planning and competitive analysis.</dd></div>
+          <div><dt>My role</dt><dd>Lead and only product designer, user researcher, and CSS and HTML polish.</dd></div>
+          <div><dt>When</dt><dd>During my time at HG Insights, 2019 to 2021.</dd></div>
+          <div><dt>Result</dt><dd>Released, then sold to new and existing customers.</dd></div>
+        </dl>
+      </div>
+    </header>
+
+    <div class="band overlap"><div class="wrap">
+      <Figure src={hero} eager alt="Top Technologies dashboard ranking ten vendors by the number of companies using them, with details for Amazon alongside" caption="Top Technologies, one of the released dashboards." />
+    </div></div>
+
+    <section class="band"><div class="wrap split">
+      <h2>Start with the questions people ask</h2>
+      <div>
+        <p>I talked with domain experts and stakeholders inside the company, then built the requirements around the questions our personas ask when they plan a market.</p>
+        <ul class="questions">
+          <li>How big is my target market?</li>
+          <li>Which industries or territories should I expand into?</li>
+          <li>Who are the competitors in my space?</li>
+        </ul>
+      </div>
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="split">
+        <h2>Try several ways to move through the data</h2>
+        <div>
+          <p>After looking at similar products, I sketched and wireframed different structures, navigation and chart types. Four directions came out of it: a wizard, templates, a guided path and a tabular layout.</p>
+        </div>
+      </div>
+      <div class="pair">
+        <Figure src={whiteboard} sizes={half} alt="Whiteboard sketch of three screens for total, serviceable and obtainable market, with notes on how to break down spend" caption="Whiteboard sketch of the total, serviceable and obtainable market views." />
+        <Figure src={wireframes} sizes={half} alt="Wireframes in four columns labeled Wizard, Templates, Guided and Tabular" caption="Wireframes comparing four navigation directions." />
+      </div>
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="split">
+        <h2>Prototype with live data</h2>
+        <div>
+          <p>User flows let me see each use case inside each navigation structure. I also worked with a developer to prototype the experience in Tableau, so the people we interviewed could react to real numbers.</p>
+        </div>
+      </div>
+      <Figure src={flow} wide alt="User flow from market definition, through exploring dynamics, to activation and export, with a wireframe under each step" caption="User flow from defining a market to exporting it." />
+    </div></section>
+
+    <section class="findings band"><div class="wrap">
+      <div class="split">
+        <h2>Ten of twelve participants wanted to make the market their own</h2>
+        <div>
+          <p>I captured what we learned from interviews and design feedback sessions in Miro, then summarized and tracked it in Jira. Personalization was the clearest theme.</p>
+        </div>
+      </div>
+      <Figure src={matrix} wide alt="Research matrix with eleven themes as rows, participants P1 to P12 as columns, and related Jira work. Personalizing the market is checked for ten participants. Unintuitive flow and confusing categories are checked for six each." caption="Themes by participant, with the related Jira work. Some internal details are covered." />
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="split">
+        <h2>What changed because of it</h2>
+        <div>
+          <p>We added ways for people to define the market in their own terms: their own company size ranges, their own spend categories, and a starting point based on a product they already know. The feedback also led to other design changes, such as moving to tab navigation.</p>
+        </div>
+      </div>
+      <div class="trio">
+        <Figure src={ranges} sizes="(min-width: 800px) 370px, 92vw" alt="Dialog for naming company size ranges, with SMB, Mid-Market and Enterprise rows" caption="Custom company size ranges." />
+        <Figure src={custom} sizes="(min-width: 800px) 370px, 92vw" alt="Dialog for building a custom IT spend category from weighted parts" caption="Custom spend categories." />
+        <Figure src={categories} sizes="(min-width: 800px) 370px, 92vw" alt="Form for choosing product categories, or searching for a product you know" caption="Starting from a known product." />
+      </div>
+    </div></section>
+
+    <section class="band"><div class="wrap">
+      <div class="split">
+        <h2>Agree on a first release, then build it together</h2>
+        <div>
+          <p>Using the customer feedback and the development team's estimates, my product manager and I agreed on what the first version needed. I made a high-fidelity prototype to communicate it.</p>
+          <p>I stayed with the developers through the build, specified additions to Whitecap, the design system I created for HG Insights, and committed CSS to polish the result.</p>
+          <p><a class="button" href={prototype}>Open the prototype in Figma</a></p>
+        </div>
+      </div>
+      <div class="pair">
+        <Figure src={market} sizes={half} alt="Global Market Analysis dashboard with spend by region, a world map and spend by category" caption="Global Market Analysis." />
+        <Figure src={segment} sizes={half} alt="Segment Analysis dashboard with four charts, by country, industry, revenue range and employee range" caption="Segment Analysis." />
+        <Figure src={heatmap} sizes={half} alt="Spend Dynamics heatmap of industries by country, with darker cells for higher spend" caption="Spend Dynamics." />
+        <Figure src={share} sizes={half} alt="Technology Market Share chart comparing five products across industries" caption="Technology Market Share." />
+      </div>
+    </div></section>
+
+    <section class="band"><div class="wrap split tall">
+      <div>
+        <h2>Keep going after launch</h2>
+        <p>The company sold the product to new and existing customers. I kept working with users on a simpler experience, such as combining several install reports into one, so people could see who, where and when in a single view of the competition.</p>
+      </div>
+      <Figure src={combined} sizes="(min-width: 800px) 700px, 92vw" alt="One report combining market presence, market penetration by industry, and quarterly growth in new customers" caption="A later iteration that joins three install reports." />
+    </div></section>
+
+    <nav class="next band" aria-label="Next case study"><div class="wrap">
+      <p>Next case study</p>
+      <a href={oldSite.invoca}>Invoca: Signal AI</a>
+    </div></nav>
+  </article>
+</Base>

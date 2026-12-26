@@ -1,0 +1,67 @@
+---
+import '@fontsource-variable/figtree';
+import '../styles/global.css';
+import { Image, getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import logo from '../assets/home/logo-white.png';
+import defaultCard from '../assets/hg/global-market-analysis.png';
+import { link, email, linkedin } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  card?: ImageMetadata;
+}
+const { title, description, card = defaultCard } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site);
+const cardImage = await getImage({ src: card, width: 1200, format: 'png' });
+const isLive = Astro.site?.hostname === 'danshank.com';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {!isLive && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={url} />
+    <link rel="icon" href={link('/favicon.ico')} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={new URL(cardImage.src, Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header band">
+      <div class="wrap">
+        <a class="brand" href={link('/')}>
+          <Image src={logo} alt="" width={35} height={40} densities={[1, 2]} />
+          Dan Shank
+        </a>
+        <nav aria-label="Main">
+          <a href={link('/#work')}>Work</a>
+          <a href={link('/#about')}>About</a>
+          <a href={link('/dan_shank_resume.pdf')}>Resume</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot /></main>
+    <footer id="contact" class="band">
+      <div class="wrap">
+        <h2>Get in touch</h2>
+        <p class="mail"><a href={`mailto:${email}`}>{email}</a></p>
+        <ul>
+          <li><a href={linkedin}>LinkedIn</a></li>
+          <li><a href={link('/dan_shank_resume.pdf')}>Resume (PDF)</a></li>
+          <li>Santa Barbara, CA</li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
