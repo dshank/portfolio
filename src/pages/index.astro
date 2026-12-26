@@ -2,7 +2,6 @@
 import { Image, Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import { link, oldSite } from '../site';
-import market from '../assets/hg/global-market-analysis.png';
 import technologies from '../assets/hg/top-technologies.png';
 import invoca from '../assets/home/invoca-topics.png';
 import agia from '../assets/home/agia-desktop.png';
@@ -31,17 +30,13 @@ const earlier = [
 >
   <section class="hero band">
     <div class="wrap">
-      <div class="words">
+      <div>
         <h1>I lead product design teams, and I still build.</h1>
         <p>
           I'm Dan Shank, Director of Product Design for the Data &amp; Insights division of Tyler Technologies. We make
           software that helps the public sector shape, analyze and publish its data.
         </p>
         <p class="actions"><a class="button" href="#work">See my work</a> <a href={link('/dan_shank_resume.pdf')}>Read my resume</a></p>
-      </div>
-      <div class="shot">
-        <Picture src={market} formats={['webp']} widths={[600, 1000, 1624]} sizes="(min-width: 900px) 900px, 130vw" loading="eager" fetchpriority="high"
-          alt="Market Intelligence dashboard for HG Insights, with spend by region, a world map and spend by category" />
       </div>
     </div>
   </section>
