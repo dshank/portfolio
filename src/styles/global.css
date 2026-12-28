@@ -87,7 +87,6 @@ body:has(.hero, .case-head) .site-header { position: absolute; inset: 0 0 auto; 
 .feature h3 { font-size: clamp(26px, 2.8vw, 34px); margin-bottom: 12px; }
 h3 a { color: var(--navy); }
 .now { background: linear-gradient(115deg, #f8c9b6, var(--peach) 60%, #ec9d86); }
-.now .lead { margin-top: 14px; }
 .now dl { margin: 34px 0 0; display: grid; gap: 26px 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
 .now dl div { border-top: 3px solid var(--navy); padding-top: 14px; }
 .teach { border-top: 3px solid var(--navy); margin-top: 40px; padding-top: 18px; display: grid; gap: 8px 40px; }

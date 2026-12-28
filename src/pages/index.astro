@@ -13,16 +13,16 @@ import cribbage from '../assets/home/cribbage-board.jpg';
 import portrait from '../assets/home/dan-shank.png';
 
 const now = [
-  ['Leading designers', 'I lead and manage a team of designers spread across several product areas and applications.'],
-  ['Design system adoption', 'I manage the adoption of Forge, the Tyler design system, and join in design work across teams as needed.'],
-  ['Accessibility', 'I own and improve our accessibility policies and processes.'],
-  ['Product insight', 'I own how we use Pendo for usage monitoring, customer feedback and in-app help.'],
+  ['Design Operations', 'I made the case for a central approach to scaling design and front-end work. That helped establish a DesignOps team, whose charter I drafted, and a cross-division working group.'],
+  ['AI in design', 'I led product design for Tyler\'s AI platform through early access, then drove the creation of a pilot program that tests AI design tools on evidence. I also support a colleague-led prototyping environment where more than 100 prototypes have been built.'],
+  ['Design system', 'I contribute blocks to Forge, the Tyler design system, and helped shape a chatbot component that several product teams use.'],
+  ['Leading designers', 'I match designers\' goals to what teams need, support them in leading projects, and give them more ownership of their work.'],
 ];
 const earlier = [
-  { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: oldSite.agia },
   { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: oldSite.turbopatent },
-  { name: 'Escrow timeline', text: 'A cheat sheet that shows first-time home buyers the people, documents and deadlines in escrow. I made it after buying my own home.', img: escrow, fit: true, alt: 'Timeline of the escrow process from accepted offer to close, with the deposit, inspection, appraisal and loan deadlines marked', href: oldSite.escrow },
+  { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: oldSite.agia },
   { name: 'Travel cribbage board', text: 'A folding, full-track board in maple, bubinga and walnut. One of many wood projects I build in my spare time.', img: cribbage, fit: true, alt: 'Finished wooden cribbage board with rounded ends and long tracks of peg holes', href: oldSite.cribbage },
+  { name: 'Escrow timeline', text: 'A cheat sheet that shows first-time home buyers the people, documents and deadlines in escrow. I made it after buying my own home.', img: escrow, fit: true, alt: 'Timeline of the escrow process from accepted offer to close, with the deposit, inspection, appraisal and loan deadlines marked', href: oldSite.escrow },
 ];
 ---
 
@@ -35,8 +35,8 @@ const earlier = [
       <div>
         <h1>I enable teams to build better customer experiences.</h1>
         <p>
-          I'm Dan Shank, Director of Product Design and Design Operations lead for the Data &amp; Insights division of Tyler
-          Technologies. I bring teams a shared design system, accessibility practices and customer feedback they can build on.
+          I'm Dan Shank, Director of Product Design and Design Operations lead at Tyler Technologies. I help teams across the
+          company design and build with a shared design system, AI prototyping and tools we test before we adopt.
         </p>
         <p class="actions"><a class="button" href="#work">See my work</a> <a href={link('/dan_shank_resume.pdf')}>Read my resume</a></p>
       </div>
@@ -81,7 +81,6 @@ const earlier = [
   <section class="now band">
     <div class="wrap">
       <h2>What I do now</h2>
-      <p class="lead">I joined Tyler Technologies as Lead Product Designer in 2021 and became Director in July 2022.</p>
       <dl>
         {now.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
       </dl>
