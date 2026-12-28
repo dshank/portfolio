@@ -3,7 +3,8 @@ import { Image, Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import { link, oldSite } from '../site';
 import technologies from '../assets/hg/top-technologies.png';
-import invoca from '../assets/home/invoca-topics.png';
+import waveform from '../assets/home/invoca-waveform.gif';
+import waveformStill from '../assets/home/invoca-waveform-still.png';
 import agia from '../assets/home/agia-desktop.png';
 import turbopatent from '../assets/home/turbopatent.png';
 import escrow from '../assets/home/escrow-timeline.png';
@@ -26,15 +27,15 @@ const earlier = [
 
 <Base
   title="Dan Shank | Product design leader"
-  description="Dan Shank is Director of Product Design at Tyler Technologies, Data & Insights. Case studies in data products, AI and design leadership."
+  description="Dan Shank enables teams to build better customer experiences. Director of Product Design and Design Operations lead at Tyler Technologies, and adjunct professor at Westmont College."
 >
   <section class="hero band">
     <div class="wrap">
       <div>
-        <h1>I lead product design teams, and I still build.</h1>
+        <h1>I enable teams to build better customer experiences.</h1>
         <p>
-          I'm Dan Shank, Director of Product Design for the Data &amp; Insights division of Tyler Technologies. We make
-          software that helps the public sector shape, analyze and publish its data.
+          I'm Dan Shank, Director of Product Design and Design Operations lead for the Data &amp; Insights division of Tyler
+          Technologies. I bring teams a shared design system, accessibility practices and customer feedback they can build on.
         </p>
         <p class="actions"><a class="button" href="#work">See my work</a> <a href={link('/dan_shank_resume.pdf')}>Read my resume</a></p>
       </div>
@@ -58,9 +59,13 @@ const earlier = [
         </div>
       </article>
       <article class="feature flip">
-        <a class="pic" href={oldSite.invoca} tabindex="-1" aria-hidden="true">
-          <Picture src={invoca} formats={['webp']} widths={[480, 800, 1200]} sizes="(min-width: 900px) 700px, 92vw" alt="" />
-        </a>
+        <div class="pic waveform">
+          <picture>
+            <source srcset={waveformStill.src} media="(prefers-reduced-motion: reduce)" />
+            <img src={waveform.src} data-still={waveformStill.src} width={waveform.width} height={waveform.height} loading="lazy" alt="Animated sound wave of a phone call" />
+          </picture>
+          <button type="button" class="pause" hidden>Pause animation</button>
+        </div>
         <div>
           <h3><a href={oldSite.invoca}>Invoca: Signal AI</a></h3>
           <p>
@@ -80,6 +85,14 @@ const earlier = [
       <dl>
         {now.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
       </dl>
+      <div class="teach">
+        <h3>I'm also a teacher</h3>
+        <p>
+          Since 2019 I have been an adjunct professor of computer science at Westmont College, teaching software development
+          and user-centered design. My students learn user research, visual and interaction design, design systems and how to
+          build software in groups.
+        </p>
+      </div>
     </div>
   </section>
 
@@ -112,11 +125,26 @@ const earlier = [
         </p>
         <p>
           I love learning from the people around me. Many wonderful people have helped me become a better designer and
-          communicator, so I look for ways to do the same. I have taught software development and user-centered design at
-          Westmont College since 2019, and I organize the Santa Barbara UX Meetup.
+          communicator, so I look for ways to do the same, in the classroom and at work. I also organize the Santa Barbara UX
+          Meetup.
         </p>
         <p>I have a master's in Human Centered Design &amp; Engineering from the University of Washington.</p>
       </div>
     </div>
   </section>
 </Base>
+
+<script>
+  // Lets people stop the looping sound wave. Visitors who ask for less motion get the still image and no button.
+  const button = document.querySelector<HTMLButtonElement>('.pause');
+  const img = document.querySelector<HTMLImageElement>('.waveform img');
+  if (button && img && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const moving = img.src;
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      const playing = img.src === moving;
+      img.src = playing ? img.dataset.still! : moving;
+      button.textContent = playing ? 'Play animation' : 'Pause animation';
+    });
+  }
+</script>

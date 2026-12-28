@@ -64,10 +64,10 @@ body:has(.hero, .case-head) .site-header { position: absolute; inset: 0 0 auto; 
 .hero {
   background: var(--blues);
   color: #e6f0f2;
-  padding-block: calc(var(--head) + clamp(48px, 9vw, 128px)) clamp(64px, 11vw, 160px);
+  padding-block: calc(var(--head) + clamp(36px, 5vw, 72px)) clamp(48px, 6.5vw, 92px);
 }
-.hero h1 { color: #fff; margin-bottom: 26px; max-width: 13ch; font-size: clamp(42px, 7vw, 88px); line-height: 1; letter-spacing: -0.025em; }
-.hero p { max-width: 56ch; }
+.hero h1 { color: #fff; margin-bottom: 26px; max-width: 23ch; font-size: clamp(40px, 6vw, 78px); line-height: 1.02; letter-spacing: -0.025em; }
+.hero p { max-width: 72ch; }
 .hero a:not(.button) { color: #fff; }
 .hero .button { background: var(--peach); color: var(--navy); }
 .hero .button:hover { background: #fff; }
@@ -76,12 +76,19 @@ body:has(.hero, .case-head) .site-header { position: absolute; inset: 0 0 auto; 
 .feature { display: grid; gap: 22px; margin-top: clamp(32px, 4vw, 56px); }
 .feature .pic, .earlier .pic { display: block; border: 1px solid var(--rule); border-radius: var(--round); overflow: hidden; }
 .feature img { width: 100%; }
+/* The GIF is 434px wide, so it stays at its own size and doesn't blur. */
+.feature .waveform { position: relative; display: grid; place-items: center; background: #fff; padding: 48px 20px 64px; }
+.waveform img { width: auto; }
+.pause { position: absolute; right: 10px; bottom: 8px; min-height: 40px; padding: 6px 14px; border: 0; border-radius: 999px; background: #e6f0f2; color: var(--navy); font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.pause:hover { background: var(--rule); }
 .feature h3 { font-size: clamp(26px, 2.8vw, 34px); margin-bottom: 12px; }
 h3 a { color: var(--navy); }
 .now { background: var(--grain), linear-gradient(115deg, #f8c9b6, var(--peach) 60%, #ec9d86); }
 .now .lead { margin-top: 14px; }
 .now dl { margin: 34px 0 0; display: grid; gap: 26px 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
 .now dl div { border-top: 3px solid var(--navy); padding-top: 14px; }
+.teach { border-top: 3px solid var(--navy); margin-top: 40px; padding-top: 18px; display: grid; gap: 8px 40px; }
+.teach h3 { font-size: clamp(26px, 2.8vw, 34px); }
 dt { font-weight: 700; color: var(--navy); }
 dd { margin: 4px 0 0; }
 .earlier { list-style: none; padding: 0; margin: 34px 0 0; display: grid; gap: 36px 28px; grid-template-columns: minmax(0, 1fr); }
@@ -133,6 +140,7 @@ figcaption a { white-space: nowrap; }
   .about .wrap { grid-template-columns: 260px 1fr; gap: 56px; }
 }
 @media (min-width: 900px) {
+  .teach { grid-template-columns: 1fr 2fr; }
   .feature { grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center; }
   .feature.flip .pic { order: 2; }
   .feature.flip { grid-template-columns: 1fr 1.5fr; }
