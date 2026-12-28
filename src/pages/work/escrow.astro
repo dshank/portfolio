@@ -1,0 +1,63 @@
+---
+import Case from '../../layouts/Case.astro';
+import Figure from '../../components/Figure.astro';
+import { link } from '../../site';
+import timeline from '../../assets/home/escrow-timeline.png';
+import sheets from '../../assets/escrow/sketch-sheets.jpg';
+import lines from '../../assets/escrow/sketch-timeline.jpg';
+import primary from '../../assets/escrow/primary-personas.png';
+import secondary from '../../assets/escrow/secondary-personas.png';
+
+const half = '(min-width: 800px) 570px, 92vw';
+---
+
+<Case
+  title="Escrow timeline"
+  description="A cheat sheet by Dan Shank that explains the escrow process to people buying their first home."
+  card={timeline}
+  heading="Explaining escrow to first-time home buyers"
+  lead="Buying a first home means big decisions in a short time. I made a cheat sheet that shows who is involved in escrow, what is due and when."
+  summary={[
+    ['Problem', 'Escrow involves people, deadlines and documents that are confusing if you have never been through it.'],
+    ['My role', 'A side project. I did the research, writing and design, with help from my real estate agent, Dan Zia.'],
+    ['When', 'After I bought my own home in 2017.'],
+    ['Result', 'The ZiaGroup used it in the packet they give to new buyers.'],
+  ]}
+  next="hg"
+>
+  <Figure slot="hero" src={timeline} wide eager alt="Timeline of the escrow process from accepted offer to close, with the deposit, inspection, appraisal and loan deadlines marked" caption="The escrow timeline." />
+
+  <section class="band"><div class="wrap split">
+    <h2>Learn it from people who do it every day</h2>
+    <div>
+      <p>Dan Zia offered his help in exchange for using the finished sheets in his own business. I interviewed him and his business partner, and added what I remembered from my own purchase.</p>
+      <p><a class="button" href={link('/escrow_timeline.pdf')}>Open the cheat sheet (PDF)</a></p>
+    </div>
+  </div></section>
+
+  <section class="findings band"><div class="wrap">
+    <div class="split">
+      <h2>One sheet was not enough</h2>
+      <div>
+        <p>I sketched ways to fit everything on a single page. With so many people and documents involved there was too much to show, so I split it into three sheets.</p>
+      </div>
+    </div>
+    <div class="pair">
+      <Figure src={sheets} sizes={half} alt="Pencil sketch of four rows, each with a progress bar and document icons for one person in the process" caption="A row for each person, with their documents." />
+      <Figure src={lines} sizes={half} alt="Pencil sketch of a timeline from start to close, with a row for each person underneath" caption="One timeline shared by everyone." />
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="split">
+      <h2>Refine the words</h2>
+      <div>
+        <p>I designed the sheets in Sketch and reviewed them with Dan Zia along the way. Most of the changes were to the language in my descriptions.</p>
+      </div>
+    </div>
+    <div class="pair">
+      <Figure src={primary} sizes={half} alt="Primary personas sheet listing the buyer's agent, inspector, loan agent and escrow, with the documents each one handles" caption="People the buyer deals with directly." />
+      <Figure src={secondary} sizes={half} alt="Secondary personas sheet listing the seller, underwriter, appraiser, insurance provider and HOA board, with their documents" caption="People working in the background." />
+    </div>
+  </div></section>
+</Case>

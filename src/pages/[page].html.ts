@@ -1,11 +1,11 @@
 import type { APIRoute } from 'astro';
-import { link } from '../site';
+import { link, projects } from '../site';
 
 // Old addresses that people may have saved, and where each one goes now.
 const moved: Record<string, string> = {
-  hg: '/work/hg-insights/',
   about: '/#about',
   dan_shank_ux_portfolio: '/',
+  ...Object.fromEntries(Object.entries(projects).map(([page, { path }]) => [page, path])),
 };
 
 export const getStaticPaths = () => Object.keys(moved).map((page) => ({ params: { page } }));

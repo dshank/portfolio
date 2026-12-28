@@ -1,0 +1,75 @@
+---
+import Case from '../../layouts/Case.astro';
+import Figure from '../../components/Figure.astro';
+import board from '../../assets/cribbage/board.jpg';
+import sketch from '../../assets/cribbage/sketch.jpg';
+import glueup from '../../assets/cribbage/glue-up.jpg';
+import template from '../../assets/cribbage/template.jpg';
+import rough from '../../assets/cribbage/rough-shape.jpg';
+import router from '../../assets/cribbage/router.jpg';
+import taped from '../../assets/cribbage/halves-taped.jpg';
+import track from '../../assets/cribbage/track-template.jpg';
+import tracks from '../../assets/cribbage/tracks.jpg';
+import dryfit from '../../assets/cribbage/dry-fit.jpg';
+import drilling from '../../assets/cribbage/drilling.jpg';
+import open from '../../assets/cribbage/open.jpg';
+import closed from '../../assets/cribbage/closed.jpg';
+import hinges from '../../assets/cribbage/hinges.jpg';
+import inside from '../../assets/cribbage/inside.jpg';
+
+const half = '(min-width: 800px) 570px, 92vw';
+const third = '(min-width: 800px) 370px, (min-width: 500px) 45vw, 92vw';
+
+const steps = [
+  { src: sketch, alt: 'Sketches of the board and its parts in a spiral notebook', caption: 'Planning on paper.' },
+  { src: glueup, alt: 'Small blocks of wood glued side by side and held with clamps', caption: 'Gluing up the blocks.' },
+  { src: template, alt: 'Paper peg-hole template beside the glued board, both with rounded ends', caption: 'Matching the board to a template.' },
+  { src: rough, alt: 'Rounded end of the board cut into rough angles before sanding', caption: 'Roughing out the curve.' },
+  { src: router, alt: 'Glued maple blocks on a router table with wood shavings', caption: 'Shaping with the router.' },
+  { src: taped, alt: 'Two halves of the board taped shut on a router table', caption: 'Taping the halves together to shape them as one.' },
+  { src: track, alt: 'Peg-hole template taped to the track pieces, with an awl and a hammer', caption: 'Marking the peg holes.' },
+  { src: tracks, alt: 'Three thin strips of dark wood joined by curved ends to form a track', caption: 'The track, cut to split at the fold.' },
+  { src: dryfit, alt: 'Track pieces laid on the pale board before finishing', caption: 'Checking the fit.' },
+  { src: drilling, alt: 'Drill press above the finished track with rows of holes', caption: 'Drilling the holes.' },
+];
+---
+
+<Case
+  title="Travel cribbage board"
+  description="A folding, full-track cribbage board that Dan Shank designed and built by hand."
+  card={board}
+  heading="A full-track cribbage board that folds up to travel"
+  lead="Cribbage players keep score by moving pegs around a wooden board. I wanted one with a full-length track that could fold in half and carry its own cards and pegs."
+  summary={[
+    ['Goal', 'A full-track design that folds, with room inside for the cards and pegs.'],
+    ['Materials', 'Maple, bubinga, walnut, rare earth magnets and barrel hinges.'],
+    ['Tools', 'Paper and pencil, Sketch, chop saw, palm router, glue and clamps, random orbital sander, drill press, foam brushes and tung oil.'],
+  ]}
+  next="escrow"
+>
+  <Figure slot="hero" src={board} eager alt="Finished cribbage board, open, with a dark red track on a pale maple base" caption="The finished board." />
+
+  <section class="band"><div class="wrap split">
+    <h2>The hard part is the fold</h2>
+    <div>
+      <p>A full track is difficult to split evenly down the middle. Shaping the board by hand adds a second problem, because the two halves have to line up exactly when it is open and again when it is shut.</p>
+    </div>
+  </div></section>
+
+  <section class="findings band"><div class="wrap">
+    <h2>From sketch to drill press</h2>
+    <div class="gallery">
+      {steps.map((s) => <Figure {...s} sizes={third} />)}
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <h2>Open, shut and packed</h2>
+    <div class="pair">
+      <Figure src={open} sizes={half} alt="Finished board lying open outdoors, with the track running across both halves" caption="Open and ready to play." />
+      <Figure src={inside} sizes={half} alt="Underside of the open board, with black-lined spaces for cards and pegs" caption="Space for the cards and pegs." />
+      <Figure src={closed} sizes={half} alt="Board folded shut, with the track lined up on top" caption="Folded." />
+      <Figure src={hinges} sizes={half} alt="End of the folded board, showing two brass hinges, two magnets and layers of maple and walnut" caption="Barrel hinges and magnets." />
+    </div>
+  </div></section>
+</Case>

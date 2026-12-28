@@ -1,11 +1,9 @@
 ---
 import { Image, Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import { link, oldSite } from '../site';
+import Waveform from '../components/Waveform.astro';
+import { link, projects } from '../site';
 import technologies from '../assets/hg/top-technologies.png';
-import analyzing from '../assets/home/invoca-analyzing.png';
-import waveform from '../assets/home/invoca-waveform.gif';
-import waveformStill from '../assets/home/invoca-waveform-still.png';
 import agia from '../assets/home/agia-desktop.png';
 import turbopatent from '../assets/home/turbopatent.png';
 import escrow from '../assets/home/escrow-timeline.png';
@@ -19,10 +17,10 @@ const now = [
   ['Leading designers', 'I help designers grow into leaders by matching their goals to what the company needs and giving them more ownership.'],
 ];
 const earlier = [
-  { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: oldSite.turbopatent },
-  { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: oldSite.agia },
-  { name: 'Travel cribbage board', text: 'A folding, full-track board in maple, bubinga and walnut. One of many wood projects I build in my spare time.', img: cribbage, fit: true, alt: 'Finished wooden cribbage board with rounded ends and long tracks of peg holes', href: oldSite.cribbage },
-  { name: 'Escrow timeline', text: 'A cheat sheet that shows first-time home buyers the people, documents and deadlines in escrow. I made it after buying my own home.', img: escrow, fit: true, alt: 'Timeline of the escrow process from accepted offer to close, with the deposit, inspection, appraisal and loan deadlines marked', href: oldSite.escrow },
+  { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: link(projects.turbopatent.path) },
+  { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: link(projects.agia.path) },
+  { name: 'Travel cribbage board', text: 'A folding, full-track board in maple, bubinga and walnut. One of many wood projects I build in my spare time.', img: cribbage, fit: true, alt: 'Finished wooden cribbage board with rounded ends and long tracks of peg holes', href: link(projects.cribbage.path) },
+  { name: 'Escrow timeline', text: 'A cheat sheet that shows first-time home buyers the people, documents and deadlines in escrow. I made it after buying my own home.', img: escrow, fit: true, alt: 'Timeline of the escrow process from accepted offer to close, with the deposit, inspection, appraisal and loan deadlines marked', href: link(projects.escrow.path) },
 ];
 ---
 
@@ -47,11 +45,11 @@ const earlier = [
     <div class="wrap">
       <h2>Selected work</h2>
       <article class="feature">
-        <a class="pic" href={link('/work/hg-insights/')} tabindex="-1" aria-hidden="true">
+        <a class="pic" href={link(projects.hg.path)} tabindex="-1" aria-hidden="true">
           <Picture src={technologies} formats={['webp']} widths={[480, 800, 1200, 1600]} sizes="(min-width: 900px) 700px, 92vw" alt="" />
         </a>
         <div>
-          <h3><a href={link('/work/hg-insights/')}>HG Insights: Market Intelligence</a></h3>
+          <h3><a href={link(projects.hg.path)}>HG Insights: Market Intelligence</a></h3>
           <p>
             Sales and product leaders needed to size their markets. As the only product designer, I led design and research
             from the first concept to a released, revenue-generating product.
@@ -59,16 +57,9 @@ const earlier = [
         </div>
       </article>
       <article class="feature flip">
-        <div class="pic waveform">
-          <Picture src={analyzing} formats={['webp']} alt="Invoca screen titled Analyzing Calls, with a sound wave moving across it" />
-          <picture class="wave">
-            <source srcset={waveformStill.src} media="(prefers-reduced-motion: reduce)" />
-            <img src={waveform.src} data-still={waveformStill.src} width={waveform.width} height={waveform.height} loading="lazy" alt="" />
-          </picture>
-          <button type="button" class="pause" aria-label="Pause animation" hidden></button>
-        </div>
+        <div class="pic"><Waveform /></div>
         <div>
-          <h3><a href={oldSite.invoca}>Invoca: Signal AI</a></h3>
+          <h3><a href={link(projects.invoca.path)}>Invoca: Signal AI</a></h3>
           <p>
             I worked with a data scientist on a new machine learning product that finds common topics in phone calls. My
             ideation, prototypes and user research turned its results into something marketers could read and act on.
@@ -132,19 +123,3 @@ const earlier = [
     </div>
   </section>
 </Base>
-
-<script>
-  // Lets people stop the looping sound wave. Visitors who ask for less motion get the still image and no button.
-  const button = document.querySelector<HTMLButtonElement>('.pause');
-  const img = document.querySelector<HTMLImageElement>('.wave img');
-  if (button && img && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const moving = img.src;
-    button.hidden = false;
-    button.addEventListener('click', () => {
-      const playing = img.src === moving;
-      img.src = playing ? img.dataset.still! : moving;
-      button.classList.toggle('play', playing);
-      button.setAttribute('aria-label', playing ? 'Play animation' : 'Pause animation');
-    });
-  }
-</script>

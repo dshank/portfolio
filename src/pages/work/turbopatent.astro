@@ -1,0 +1,85 @@
+---
+import Case from '../../layouts/Case.astro';
+import Figure from '../../components/Figure.astro';
+import { link, prototypes } from '../../site';
+import hero from '../../assets/home/turbopatent.png';
+import workflow from '../../assets/turbopatent/workflow.png';
+import flow from '../../assets/turbopatent/flow-sketch.png';
+import sketch from '../../assets/turbopatent/wireframe-sketch.jpg';
+import editor from '../../assets/turbopatent/editor.jpg';
+import drawing from '../../assets/turbopatent/drawing-module.jpg';
+import claims from '../../assets/turbopatent/claims-module.png';
+
+const half = '(min-width: 800px) 570px, 92vw';
+---
+
+<Case
+  title="TurboPatent: Shell Builder"
+  description="How Dan Shank designed a tool that sets up a patent attorney's response to the US patent office."
+  card={hero}
+  heading="Giving patent attorneys a head start on every response"
+  lead="TurboPatent is a suite of web applications that helps patent attorneys draft and prosecute patent applications. I designed Shell Builder, which sets up an attorney's response when the patent office pushes back."
+  summary={[
+    ['Problem', 'Attorneys had a fixed time to answer each Office Action, and began by building the response document by hand.'],
+    ['My role', 'UX Designer, then Product Manager and UX Designer. I also ran the user research and wrote CSS and HTML.'],
+    ['When', 'During my time at TurboPatent, January 2014 to June 2016.'],
+    ['Result', 'Development was well under way when business priorities changed and the project was shelved. It later returned with a less interactive design.'],
+  ]}
+  next="agia"
+>
+  <Figure slot="hero" src={hero} eager alt="Create an OA Response Shell page, with three templates to pick from and a form for uploading an Office Action" caption="Starting a response from a template and an uploaded Office Action." />
+
+  <section class="band"><div class="wrap split">
+    <h2>What an Office Action asks for</h2>
+    <div>
+      <p>An Office Action is a rejection, or a request to clarify parts of a patent application, from the US Patent and Trademark Office. The attorney's reply starts with a shell: details from the Office Action, a set document structure and large blocks of standard text.</p>
+      <p>The sections change with the parts of the application that were rejected, so every shell is a little different.</p>
+      <p><a href={link('/Example_OA_response.pdf')}>Read a sample Office Action response (PDF)</a></p>
+    </div>
+  </div></section>
+
+  <section class="findings band"><div class="wrap split">
+    <div>
+      <h2>Learn how attorneys really work</h2>
+      <p>I talked with experts inside the company and with current and prospective customers to map what happens after an Office Action arrives. Amending, analyzing and arguing turned out to be a loop, not a straight line.</p>
+    </div>
+    <Figure src={workflow} sizes={half} alt="Flow chart. The attorney gets an Office Action, talks with the client, puts it off until the due date approaches, gets an analysis, then loops between amending, analyzing and arguing before sending the response." caption="An attorney's workflow, procrastination included." />
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="split">
+      <h2>Sketch a shorter path</h2>
+      <div>
+        <p>We talked through a new user flow, then I sketched wireframes that fit the information architecture we already had.</p>
+      </div>
+    </div>
+    <div class="pair">
+      <Figure src={flow} sizes={half} alt="Hand-drawn flow from an email link or landing page, through uploading an Office Action, to a shell in TurboPatent" caption="Two ways into a finished shell." />
+      <Figure src={sketch} sizes={half} alt="Whiteboard wireframe of the editor, with a document outline on the left and a list of panel ideas on the right" caption="Early layout for the editor." />
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="split">
+      <h2>Agree on a first release and test it</h2>
+      <div>
+        <p>Once we had agreed what belonged in the first release, I built a prototype to test with users and to show developers how it should behave. I made small changes from that feedback, and development began.</p>
+        <p><a class="button" href={prototypes.shellBuilder}>Open the prototype</a></p>
+      </div>
+    </div>
+    <Figure src={editor} wide alt="Shell Builder editor with a document outline, the response document, and a panel of details taken from the Office Action" caption="The editor, with details from the Office Action filled in." />
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="split">
+      <h2>Other parts of TurboPatent</h2>
+      <div>
+        <p>A patent application has many pieces, such as drawings, claims and forms. The suite had a module for each.</p>
+      </div>
+    </div>
+    <div class="pair">
+      <Figure src={drawing} sizes={half} alt="Drawing module with a labeled patent drawing on a grid and shape tools on the left" caption="Drawing module." />
+      <Figure src={claims} sizes={half} alt="Claims module with numbered claims on the left and a marked-up preview on the right" caption="Claims module." />
+    </div>
+  </div></section>
+</Case>

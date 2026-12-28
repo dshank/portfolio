@@ -1,0 +1,89 @@
+---
+import Case from '../../layouts/Case.astro';
+import Figure from '../../components/Figure.astro';
+import Waveform from '../../components/Waveform.astro';
+import { prototypes } from '../../site';
+import details from '../../assets/invoca/topic-details.png';
+import words from '../../assets/invoca/word-clouds.png';
+import clusters from '../../assets/invoca/cluster-map.png';
+import circles from '../../assets/invoca/topic-circles.png';
+import verification from '../../assets/invoca/verification.png';
+import threshold from '../../assets/invoca/threshold.png';
+import accuracy from '../../assets/invoca/accuracy.png';
+
+const tall = '(min-width: 800px) 700px, 92vw';
+const third = '(min-width: 800px) 370px, 92vw';
+---
+
+<Case
+  title="Invoca: Signal AI"
+  description="How Dan Shank designed Signal AI at Invoca, which uses machine learning to find the common topics in phone calls."
+  card={details}
+  heading="Helping marketers find the patterns in their phone calls"
+  lead="Invoca tracks and analyzes phone calls, so marketers can tie them back to digital campaigns. I led design and research for Signal AI, which uses machine learning to sort what callers talk about into topics."
+  summary={[
+    ['Problem', 'Finding topics in calls depended on training data that customers had to supply. We wanted to find those topics from the calls themselves.'],
+    ['My role', 'Senior User Experience Designer. I was lead designer and user researcher, working closely with our product manager and lead data scientist.'],
+    ['When', 'During my time at Invoca, March 2017 to November 2018.'],
+    ['Result', 'The final prototype was used in the keynote of our annual customer summit to announce the feature.'],
+  ]}
+  next="turbopatent"
+>
+  <Figure slot="hero" src={details} eager alt="Signal AI topic page with a bar chart of the most frequent words, the number of calls, marketing sources, top call centers and a sample call to play" caption="The final design for exploring one topic." />
+
+  <section class="band"><div class="wrap split tall">
+    <div>
+      <h2>Let the calls define the topics</h2>
+      <p>We developed a process that analyzed phone conversations over several weeks and grouped them by the words people used. My job was to give customers a way to understand those groups, then use them to define Signals, the categories Invoca tracks on every call.</p>
+    </div>
+    <div class="frame"><Waveform /></div>
+  </div></section>
+
+  <section class="band"><div class="wrap split tall">
+    <div>
+      <h2>First, word clouds</h2>
+      <p>I based the first wireframes on word clouds the team was already making by hand. They helped people connect each group the algorithm found to something that happens in real calls.</p>
+    </div>
+    <Figure src={words} sizes={tall} alt="Signal Discovery wireframe with eight word clouds, one for each group of calls" caption="Iteration 1, word clouds." />
+  </div></section>
+
+  <section class="band"><div class="wrap split tall">
+    <div>
+      <h2>Then a map, which was too noisy</h2>
+      <p>I explored 2D and 3D maps of the call clusters to show how distinct each group was. Customers told us they were confusing and hard to read.</p>
+    </div>
+    <Figure src={clusters} sizes={tall} alt="Scatter plot of thousands of calls colored by twelve clusters, with a legend beside it" caption="Iteration 2, a map of call clusters." />
+  </div></section>
+
+  <section class="findings band"><div class="wrap split tall">
+    <div>
+      <h2>Simple circles made it clear</h2>
+      <p>I reduced each cluster to a circle, sized by the number of calls in it. People could select a circle to see its most frequent words and other details that helped them work out what the topic was about.</p>
+      <p><a class="button" href={prototypes.invocaExplorer}>Open the prototype</a></p>
+    </div>
+    <Figure src={circles} sizes={tall} alt="Call topics shown as circles of different sizes, with a bar chart of the selected topic's most frequent words" caption="Iteration 3, topics sized by number of calls." />
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="split">
+      <h2>Helping people trust the predictions</h2>
+      <div>
+        <p>I also designed tools that let customers check, tune and compare the models behind their Signals.</p>
+      </div>
+    </div>
+    <div class="trio">
+      <div>
+        <Figure src={verification} sizes={third} alt="Widget asking whether a call should be marked as a sale, with a call player and thumbs up and thumbs down buttons" caption="Signal verification." />
+        <p>People listen to calls the model sorted and say whether it was right. <a href={prototypes.invocaVerification}>Open the verification prototype</a></p>
+      </div>
+      <div>
+        <Figure src={threshold} sizes={third} alt="Gauge for the AI prediction confidence threshold, running from wide net to precise, with a recommended setting" caption="Confidence threshold." />
+        <p>People choose between casting a wide net and only marking calls the model is sure about. <a href={prototypes.invocaThreshold}>Open the threshold prototype</a></p>
+      </div>
+      <div>
+        <Figure src={accuracy} sizes={third} alt="Bar showing a model's overall accuracy as a range from 78 to 92 percent" caption="Model accuracy." />
+        <p>Each version of a model shows its accuracy as a range, so people can see it improve with training.</p>
+      </div>
+    </div>
+  </div></section>
+</Case>

@@ -1,0 +1,42 @@
+---
+import type { ImageMetadata } from 'astro';
+import Base from './Base.astro';
+import { link, projects } from '../site';
+
+interface Props {
+  title: string;
+  description: string;
+  card: ImageMetadata;
+  heading: string;
+  lead: string;
+  /** Short facts under the introduction, as label and text. */
+  summary: [string, string][];
+  /** The project linked at the end of the page. */
+  next: keyof typeof projects;
+}
+const { title, description, card, heading, lead, summary, next } = Astro.props;
+---
+
+<Base title={`${title} | Dan Shank`} {description} {card}>
+  <article class="case">
+    <header class="case-head band">
+      <div class="wrap">
+        <p><a href={link('/#work')}>Work</a></p>
+        <h1>{heading}</h1>
+        <p class="lead">{lead}</p>
+        <dl class="summary">
+          {summary.map(([label, text]) => (<div><dt>{label}</dt><dd>{text}</dd></div>))}
+        </dl>
+      </div>
+    </header>
+
+    <div class="band overlap"><div class="wrap"><slot name="hero" /></div></div>
+
+    <slot />
+
+    <nav class="next band" aria-label="Next project"><div class="wrap">
+      <p>Next project</p>
+      <a href={link(projects[next].path)}>{projects[next].name}</a>
+    </div></nav>
+  </article>
+</Base>
