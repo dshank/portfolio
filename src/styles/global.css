@@ -30,7 +30,6 @@ main:focus { outline: none; }
 .band { padding-block: clamp(44px, 6vw, 88px); padding-inline: max(5vw, 18px); }
 .wrap { max-width: 1160px; margin-inline: auto; }
 .lead { font-size: clamp(18px, 1.7vw, 21px); }
-.meta { color: var(--quiet); font-size: 15px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: 12px; top: -80px; background: #fff; padding: 12px 16px; z-index: 5; }
 .skip:focus { top: 12px; }
@@ -76,11 +75,15 @@ body:has(.hero, .case-head) .site-header { position: absolute; inset: 0 0 auto; 
 .feature { display: grid; gap: 22px; margin-top: clamp(32px, 4vw, 56px); }
 .feature .pic, .earlier .pic { display: block; border: 1px solid var(--rule); border-radius: var(--round); overflow: hidden; }
 .feature img { width: 100%; }
-/* The GIF is 434px wide, so it stays at its own size and doesn't blur. */
-.feature .waveform { position: relative; display: grid; place-items: center; background: #fff; padding: 48px 20px 64px; }
-.waveform img { width: auto; }
-.pause { position: absolute; right: 10px; bottom: 8px; min-height: 40px; padding: 6px 14px; border: 0; border-radius: 999px; background: #e6f0f2; color: var(--navy); font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
-.pause:hover { background: var(--rule); }
+/* The sound wave sits over the screenshot in the same place and strength as on the original site. */
+.feature .waveform { position: relative; }
+.wave { position: absolute; left: 10.2%; top: 30.3%; width: 82.5%; height: 63.8%; opacity: 0.3; mix-blend-mode: multiply; }
+.feature .wave img { width: 100%; height: 100%; }
+.pause { position: absolute; right: 8px; bottom: 8px; width: 40px; height: 40px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; background: var(--navy); cursor: pointer; }
+.pause[hidden] { display: none; }
+.pause::before { content: ''; width: 12px; height: 14px; border-inline: 4px solid #fff; }
+.pause.play::before { border: 0; background: #fff; clip-path: polygon(8% 0, 100% 50%, 8% 100%); }
+.pause:hover { background: var(--link); }
 .feature h3 { font-size: clamp(26px, 2.8vw, 34px); margin-bottom: 12px; }
 h3 a { color: var(--navy); }
 .now { background: var(--grain), linear-gradient(115deg, #f8c9b6, var(--peach) 60%, #ec9d86); }

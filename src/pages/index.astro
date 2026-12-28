@@ -3,6 +3,7 @@ import { Image, Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import { link, oldSite } from '../site';
 import technologies from '../assets/hg/top-technologies.png';
+import analyzing from '../assets/home/invoca-analyzing.png';
 import waveform from '../assets/home/invoca-waveform.gif';
 import waveformStill from '../assets/home/invoca-waveform-still.png';
 import agia from '../assets/home/agia-desktop.png';
@@ -55,16 +56,16 @@ const earlier = [
             Sales and product leaders needed to size their markets. I led design and research from the first concept to a
             released, revenue-generating product.
           </p>
-          <p class="meta">Product design, user research, front-end polish</p>
         </div>
       </article>
       <article class="feature flip">
         <div class="pic waveform">
-          <picture>
+          <Picture src={analyzing} formats={['webp']} alt="Invoca screen titled Analyzing Calls, with a sound wave moving across it" />
+          <picture class="wave">
             <source srcset={waveformStill.src} media="(prefers-reduced-motion: reduce)" />
-            <img src={waveform.src} data-still={waveformStill.src} width={waveform.width} height={waveform.height} loading="lazy" alt="Animated sound wave of a phone call" />
+            <img src={waveform.src} data-still={waveformStill.src} width={waveform.width} height={waveform.height} loading="lazy" alt="" />
           </picture>
-          <button type="button" class="pause" hidden>Pause animation</button>
+          <button type="button" class="pause" aria-label="Pause animation" hidden></button>
         </div>
         <div>
           <h3><a href={oldSite.invoca}>Invoca: Signal AI</a></h3>
@@ -72,7 +73,6 @@ const earlier = [
             Machine learning grouped phone calls by topic. Over three iterations I turned those groups into
             something marketers could read and act on.
           </p>
-          <p class="meta">Lead design, user research, AI product design</p>
         </div>
       </article>
     </div>
@@ -137,14 +137,15 @@ const earlier = [
 <script>
   // Lets people stop the looping sound wave. Visitors who ask for less motion get the still image and no button.
   const button = document.querySelector<HTMLButtonElement>('.pause');
-  const img = document.querySelector<HTMLImageElement>('.waveform img');
+  const img = document.querySelector<HTMLImageElement>('.wave img');
   if (button && img && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const moving = img.src;
     button.hidden = false;
     button.addEventListener('click', () => {
       const playing = img.src === moving;
       img.src = playing ? img.dataset.still! : moving;
-      button.textContent = playing ? 'Play animation' : 'Pause animation';
+      button.classList.toggle('play', playing);
+      button.setAttribute('aria-label', playing ? 'Play animation' : 'Pause animation');
     });
   }
 </script>
