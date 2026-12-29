@@ -1,0 +1,110 @@
+---
+import { Picture } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Waveform from '../components/Waveform.astro';
+import { link, projects } from '../site';
+import technologies from '../assets/hg/top-technologies.png';
+import agia from '../assets/home/agia-desktop.png';
+import turbopatent from '../assets/home/turbopatent.png';
+import escrow from '../assets/home/escrow-timeline.png';
+import cribbage from '../assets/home/cribbage-board.jpg';
+
+const now = [
+  ['Design Operations', 'I help scale quality design and front-end work across the company.'],
+  ['Product analytics', 'I help product teams base decisions on how people really use their products.'],
+  ['Design system', 'I help evolve Forge, our design language, for modern, accessible and chat-based experiences.'],
+  ['Leading designers', 'I help designers grow into leaders and take more ownership of their work.'],
+];
+const earlier = [
+  { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: link(projects.turbopatent.path) },
+  { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: link(projects.agia.path) },
+  { name: 'Travel cribbage board', text: 'A folding, full-track board in maple, bubinga and walnut. One of many wood projects I build in my spare time.', img: cribbage, fit: true, alt: 'Finished wooden cribbage board with rounded ends and long tracks of peg holes', href: link(projects.cribbage.path) },
+  { name: 'Escrow timeline', text: 'A cheat sheet that shows first-time home buyers the people, documents and deadlines in escrow. I made it after buying my own home.', img: escrow, fit: true, alt: 'Timeline of the escrow process from accepted offer to close, with the deposit, inspection, appraisal and loan deadlines marked', href: link(projects.escrow.path) },
+];
+---
+
+<Base
+  title="Dan Shank | Product design leader"
+  description="Dan Shank enables teams to build better customer experiences. Director of Product Design and Design Operations lead at Tyler Technologies, and adjunct professor at Westmont College."
+>
+  <section class="hero band">
+    <div class="wrap">
+      <div>
+        <h1>I enable teams to build better customer experiences.</h1>
+        <p>
+          I'm Dan Shank, Director of Product Design and Design Operations lead at Tyler Technologies. I help teams across the
+          company design and build with a shared design system, AI prototyping and tools we test before we adopt.
+        </p>
+        <p class="actions"><a class="button" href="#work">See my work</a> <a href={link('/dan_shank_resume.pdf')}>Read my resume</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="band">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <article class="feature">
+        <a class="pic" href={link(projects.hg.path)} tabindex="-1" aria-hidden="true">
+          <Picture src={technologies} formats={['webp']} widths={[480, 800, 1200, 1600]} sizes="(min-width: 900px) 700px, 92vw" alt="" />
+        </a>
+        <div>
+          <h3><a href={link(projects.hg.path)}>HG Insights: Market Intelligence</a></h3>
+          <p>
+            Sales and product leaders needed to size their markets. As the only product designer, I led design and research
+            from the first concept to a released, revenue-generating product.
+          </p>
+        </div>
+      </article>
+      <article class="feature flip">
+        <div class="pic"><Waveform /></div>
+        <div>
+          <h3><a href={link(projects.invoca.path)}>Invoca: Signal AI</a></h3>
+          <p>
+            I worked with a data scientist on a new machine learning product that finds common topics in phone calls. My
+            ideation, prototypes and user research turned its results into something marketers could read and act on.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="about band">
+    <div class="wrap">
+      <div class="intro">
+        <h2>About me</h2>
+        <div>
+          <p>
+            I believe in a cross-disciplined approach to design. My background is a mix of computer science, quality
+            assurance, user research, product management, interaction design and woodworking, which helps me take a more
+            holistic view of a design challenge.
+          </p>
+          <p>
+            I love learning from the people around me. I have also been able to teach a variety of software-related classes
+            as an adjunct at Westmont College, and I love working with students as they transition into the working world.
+          </p>
+        </div>
+      </div>
+      <h3>What I do now</h3>
+      <dl>
+        {now.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Earlier work and side projects</h2>
+      <ul class="earlier">
+        {
+          earlier.map((p) => (
+            <li>
+              <div class:list={["pic", { fit: p.fit }]}><Picture src={p.img} alt={p.alt} formats={['webp']} widths={[400, 720]} sizes="(min-width: 800px) 370px, 92vw" /></div>
+              <h3><a href={p.href}>{p.name}</a></h3>
+              <p>{p.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+</Base>
