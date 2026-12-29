@@ -92,15 +92,15 @@ h3 a { color: var(--navy); }
 .about { background: linear-gradient(115deg, #f8c9b6, var(--peach) 60%, #ec9d86); }
 /* Phones: small photo beside the heading, text below. Wider: photo beside the heading and text, at about the same height. */
 .about.band { padding-block: clamp(40px, 4.5vw, 64px); }
-.intro { display: grid; grid-template-columns: 112px 1fr; gap: 20px; align-items: center; }
+.intro { display: grid; grid-template-columns: 1fr 112px; gap: 20px; align-items: center; }
 .intro > :last-child { grid-column: 1 / -1; }
 .intro h2, .intro p:last-child { margin-bottom: 0; }
 .intro p { max-width: 74ch; }
 .portrait img { display: block; width: 100%; height: auto; border-radius: var(--round); }
 @media (min-width: 700px) {
-  .intro { grid-template-columns: clamp(220px, 24vw, 280px) 1fr; grid-template-rows: auto 1fr; gap: 14px clamp(32px, 4.5vw, 60px); align-items: start; }
-  .intro .portrait { grid-row: 1 / 3; }
-  .intro > :last-child { grid-column: 2; }
+  .intro { grid-template-columns: 1fr clamp(220px, 24vw, 280px); grid-template-rows: auto 1fr; gap: 14px clamp(32px, 4.5vw, 60px); align-items: start; }
+  .intro .portrait { grid-area: 1 / 2 / 3; }
+  .intro > :last-child { grid-column: 1; }
 }
 dt { font-weight: 700; color: var(--navy); }
 dd { margin: 4px 0 0; }
