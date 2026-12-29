@@ -1,5 +1,5 @@
 ---
-import { Image, Picture } from 'astro:assets';
+import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Waveform from '../components/Waveform.astro';
 import { link, projects } from '../site';
@@ -8,7 +8,6 @@ import agia from '../assets/home/agia-desktop.png';
 import turbopatent from '../assets/home/turbopatent.png';
 import escrow from '../assets/home/escrow-timeline.png';
 import cribbage from '../assets/home/cribbage-board.jpg';
-import portrait from '../assets/home/dan-shank.png';
 
 const now = [
   ['Design Operations', 'I am helping build a Design Operations practice that scales quality design and front-end work across the company, so teams don\'t each have to learn on their own.'],
@@ -69,9 +68,23 @@ const earlier = [
     </div>
   </section>
 
-  <section class="now band">
+  <section id="about" class="about band">
     <div class="wrap">
-      <h2>What I do now</h2>
+      <div class="intro">
+        <h2>About me</h2>
+        <div>
+          <p>
+            I believe in a cross-disciplined approach to design. My background is a mix of computer science, quality
+            assurance, user research, product management, interaction design and woodworking. That range helps me take a
+            more holistic view of a design challenge, and makes me a more versatile teammate.
+          </p>
+          <p>
+            I love learning from the people around me. Many wonderful people have helped me become a better designer and
+            communicator, so I look for ways to do the same, in the classroom and at work.
+          </p>
+        </div>
+      </div>
+      <h3>What I do now</h3>
       <dl>
         {now.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
       </dl>
@@ -100,26 +113,6 @@ const earlier = [
           ))
         }
       </ul>
-    </div>
-  </section>
-
-  <section id="about" class="about band">
-    <div class="wrap">
-      <Image src={portrait} alt="Dan Shank smiling outdoors in a baseball cap" width={373} />
-      <div>
-        <h2>About me</h2>
-        <p>
-          I believe in a cross-disciplined approach to design. My background is a mix of computer science, quality
-          assurance, user research, product management, interaction design and woodworking. That range helps me take a more
-          holistic view of a design challenge, and makes me a more versatile teammate.
-        </p>
-        <p>
-          I love learning from the people around me. Many wonderful people have helped me become a better designer and
-          communicator, so I look for ways to do the same, in the classroom and at work. I also organize the Santa Barbara UX
-          Meetup.
-        </p>
-        <p>I have a master's in Human Centered Design &amp; Engineering from the University of Washington.</p>
-      </div>
     </div>
   </section>
 </Base>
