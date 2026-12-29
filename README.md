@@ -23,5 +23,5 @@ npm run build    # write the finished site to dist/
 
 ## Publishing
 
-Every push to `master` builds and publishes the site with GitHub Pages. Until danshank.com points here,
-search engines are told not to list it.
+Every push to `master` builds and publishes the site to https://danshank.com with GitHub Pages. The domain is
+set in this repository's Settings > Pages, and its DNS is managed at IONOS.

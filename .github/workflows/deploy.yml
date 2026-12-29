@@ -16,11 +16,6 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    # When danshank.com moves here: set SITE_URL to https://danshank.com, set
-    # BASE_PATH to /, and add public/CNAME containing danshank.com.
-    env:
-      SITE_URL: https://dshank.github.io
-      BASE_PATH: /portfolio
     steps:
       - uses: actions/checkout@v7
       - uses: withastro/action@v6
