@@ -25,6 +25,3 @@ npm run build    # write the finished site to dist/
 
 Every push to `master` builds and publishes the site with GitHub Pages. Until danshank.com points here,
 search engines are told not to list it.
-
-The other files in the top folder (`index.html`, `hg.html`, `files/`, `images/` and so on) are the old Axure
-export. They are not part of the new site.
