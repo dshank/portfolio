@@ -13,47 +13,32 @@ import guide from '../../assets/agia/style-guide.png';
   description="How Dan Shank redesigned the AGIA MyAccount insurance portal for desktop and mobile."
   card={desktop}
   heading="Making insurance accounts easier to manage"
-  lead="AGIA's MyAccount portal is where people pay for and manage their insurance. The old design had many usability and performance problems, so the company set out to replace it."
-  summary={[
-    ['Problem', 'Many usability and performance issues with the existing portal.'],
-    ['My role', 'I joined as a UX design consultant, and was hired halfway through the project as the primary UX designer.'],
-    ['What I delivered', 'Design reviews, desktop and mobile prototypes, a style guide, usability tests and a report on what we learned.'],
-  ]}
+  lead="The goal was to redesign AGIA's MyAccount portal, where people pay for and manage their insurance, because the previous design had many usability and performance issues. I was brought in as a UX design consultant, then hired halfway through the project as the primary UX designer."
   next="cribbage"
 >
-  <Figure slot="hero" src={desktop} eager alt="MyAccount home page showing payments due and a table of active insurance products" caption="The redesigned home page, with payments due first." />
-
-  <section class="band"><div class="wrap split">
-    <h2>Review what was already there</h2>
+  <div slot="hero" class="devices">
     <div>
-      <p>An outside vendor had made the first wireframes and mockups. I wrote several UX review reports on them before taking on the design myself.</p>
+      <Figure src={desktop} sizes="(min-width: 800px) 74vw, 92vw" eager alt="MyAccount home page showing payments due and a table of active insurance products" caption="Home page on desktop." />
+      <p><NewTab class="button" href={prototypes.agiaDesktop}>Desktop prototype</NewTab></p>
     </div>
-  </div></section>
-
-  <section class="band"><div class="wrap split phone">
     <div>
-      <h2>Design for desktop and mobile together</h2>
-      <p>I created high-fidelity prototypes for both, based on the requirements I was given. On a phone, the same payments come first and the main navigation moves within reach of a thumb.</p>
-      <p class="actions"><NewTab class="button" href={prototypes.agiaDesktop}>Open the desktop prototype</NewTab> <NewTab class="button" href={prototypes.agiaMobile}>Open the mobile prototype</NewTab></p>
+      <Figure src={mobile} sizes="240px" eager alt="MyAccount home page on a phone, with a payment due, a Pay Now button and navigation along the bottom" caption="On a phone." />
+      <p><NewTab class="button" href={prototypes.agiaMobile}>Mobile prototype</NewTab></p>
     </div>
-    <Figure src={mobile} sizes="320px" alt="MyAccount home page on a phone, with a payment due, a Pay Now button and navigation along the bottom" />
-  </div></section>
-
-  <section class="findings band"><div class="wrap split">
-    <h2>Test it with customers</h2>
-    <div>
-      <p>I ran several formal usability tests with customers. I presented what we learned to stakeholders, along with the design changes I recommended.</p>
-    </div>
-  </div></section>
+  </div>
 
   <section class="band"><div class="wrap">
     <div class="split">
-      <h2>A style guide for the build</h2>
-      <div>
-        <p>I wrote a style guide for the developers building the new portal. It covers type, color and components. I also gave design feedback on their work as it progressed.</p>
-        <p><NewTab class="button" href={prototypes.agiaStyleGuide}>Open the style guide</NewTab></p>
-      </div>
+      <h2>Summary of work</h2>
+      <ul class="points">
+        <li>Wrote several UX review reports on the first wireframes and mockups, which were made by a third-party vendor.</li>
+        <li>Created high-fidelity prototypes for mobile and desktop based on the requirements provided.</li>
+        <li>Created a style guide to support development, covering type, color and components.</li>
+        <li>Ran several formal usability tests with customers, then presented the findings and recommended design changes to stakeholders.</li>
+        <li>Gave design feedback on the build as it progressed.</li>
+      </ul>
     </div>
     <Figure src={guide} alt="AGIA MyAccount style guide showing the Work Sans font, its weights and its text styles" caption="The style guide, starting with typography." />
+    <p class="actions"><NewTab class="button" href={prototypes.agiaStyleGuide}>Style guide</NewTab></p>
   </div></section>
 </Case>

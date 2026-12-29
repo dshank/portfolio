@@ -11,7 +11,7 @@ interface Props {
   heading: string;
   lead: string;
   /** Short facts under the introduction, as label and text. */
-  summary: [string, string][];
+  summary?: [string, string][];
   /** The project linked at the end of the page. */
   next: keyof typeof projects;
 }
@@ -25,9 +25,11 @@ const { title, description, card, heading, lead, summary, next } = Astro.props;
         <p><a href={link('/#work')}>Work</a></p>
         <h1>{heading}</h1>
         <p class="lead">{lead}</p>
-        <dl class="summary">
-          {summary.map(([label, text]) => (<div><dt>{label}</dt><dd>{text}</dd></div>))}
-        </dl>
+        {summary && (
+          <dl class="summary">
+            {summary.map(([label, text]) => (<div><dt>{label}</dt><dd>{text}</dd></div>))}
+          </dl>
+        )}
       </div>
     </header>
 
