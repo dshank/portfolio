@@ -40,14 +40,14 @@ main:focus { outline: none; }
 .site-header { position: sticky; top: 0; z-index: 4; background: var(--navy); padding-block: 14px; }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; }
 .site-header a { color: #fff; text-decoration: none; }
-.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 19px; min-height: 44px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 400; font-size: 19px; min-height: 44px; }
 .site-header nav { display: flex; gap: clamp(16px, 3vw, 32px); }
 .site-header nav a { min-height: 44px; display: inline-flex; align-items: center; }
 .site-header a:hover { text-decoration: underline; }
 .site-header :focus-visible, .hero :focus-visible, footer :focus-visible, .case-head :focus-visible { outline-color: var(--peach); }
 footer { background: var(--blues); color: #fff; }
 footer h2, footer a { color: #fff; }
-footer .mail { font-size: 20px; font-weight: 650; margin: 10px 0 18px; overflow-wrap: anywhere; }
+footer .mail { font-size: 20px; font-weight: 400; margin: 10px 0 18px; overflow-wrap: anywhere; }
 footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 32px; }
 footer li, footer li a { display: flex; align-items: center; min-height: 44px; }
 
@@ -55,7 +55,7 @@ footer li, footer li a { display: flex; align-items: center; min-height: 44px; }
    and turns navy once the page scrolls. */
 :root { --head: 72px; }
 body:has(.hero, .case-head) .site-header { position: fixed; inset: 0 0 auto; background: none; }
-body .site-header.site-header.scrolled { background: var(--navy); padding-block: 8px; box-shadow: 0 2px 14px #0b224233; }
+body .site-header.site-header.scrolled { background: var(--navy); padding-block: 8px; box-shadow: 0 2px 14px #0b224233; opacity: .9;}
 @media (prefers-reduced-motion: no-preference) { .site-header { transition: background-color 0.2s, padding 0.2s; } }
 @media (max-width: 520px) {
   :root { --head: 120px; }
@@ -107,7 +107,7 @@ dd { margin: 4px 0 0; }
 
 /* Case study */
 .case-head { background: var(--wood), var(--blues); color: #e6f0f2; padding-block: calc(var(--head) + clamp(44px, 6vw, 88px)) clamp(120px, 16vw, 230px); }
-.case-head h1 { color: #fff; max-width: 17ch; margin-bottom: 22px; }
+.case-head h1 { color: #fff; margin-bottom: 22px; }
 .case-head a { color: var(--peach); }
 .summary { display: grid; gap: 22px 36px; margin: 38px 0 0; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
 .summary dt { color: #fbd9cb; }
@@ -128,7 +128,7 @@ figcaption a { white-space: nowrap; }
 .gallery img { aspect-ratio: 4 / 3; object-fit: cover; }
 .phone figure { max-width: 300px; margin: 24px auto 0; }
 .phone .frame { border: 0; background: none; }
-.questions { list-style: none; padding: 0; margin: 22px 0 0; font: 500 clamp(22px, 2.4vw, 30px)/1.3 var(--serif); color: var(--navy); }
+.questions { list-style: none; padding: 0; margin: 22px 0 0; font: 500 clamp(22px, 2.4vw, 22px)/1.3 var(--serif); color: var(--navy); }
 .questions li { padding: 14px 0; border-top: 1px solid var(--rule); }
 .findings { background: linear-gradient(200deg, #f4f8f9, #d5e6ea); }
 .findings figcaption, .findings figcaption a { color: var(--navy); }
