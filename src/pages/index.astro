@@ -1,6 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import NewTab from '../components/NewTab.astro';
 import Waveform from '../components/Waveform.astro';
 import { link, projects } from '../site';
 import technologies from '../assets/hg/top-technologies.png';
@@ -9,12 +10,6 @@ import turbopatent from '../assets/home/turbopatent.png';
 import escrow from '../assets/home/escrow-timeline.png';
 import cribbage from '../assets/home/cribbage-board.jpg';
 
-const now = [
-  ['Design Operations', 'I help scale quality design and front-end work across the company.'],
-  ['Product analytics', 'I help product teams base decisions on how people really use their products.'],
-  ['Design system', 'I help evolve Forge, our design language, for modern, accessible and chat-based experiences.'],
-  ['Leading designers', 'I help designers grow into leaders and take more ownership of their work.'],
-];
 const earlier = [
   { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: link(projects.turbopatent.path) },
   { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: link(projects.agia.path) },
@@ -35,7 +30,7 @@ const earlier = [
           I'm Dan Shank, Director of Product Design and Design Operations lead at Tyler Technologies. I help teams across the
           company design and build with a shared design system, AI prototyping and tools we test before we adopt.
         </p>
-        <p class="actions"><a class="button" href="#work">See my work</a> <a href={link('/dan_shank_resume.pdf')}>Read my resume</a></p>
+        <p class="actions"><a class="button" href="#work">See my work</a> <NewTab href={link('/dan_shank_resume.pdf')}>Read my resume</NewTab></p>
       </div>
     </div>
   </section>
@@ -84,10 +79,6 @@ const earlier = [
           </p>
         </div>
       </div>
-      <h3>What I do now</h3>
-      <dl>
-        {now.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
-      </dl>
     </div>
   </section>
 

@@ -1,5 +1,6 @@
 ---
 import Case from '../../layouts/Case.astro';
+import NewTab from '../../components/NewTab.astro';
 import Figure from '../../components/Figure.astro';
 import { link } from '../../site';
 import timeline from '../../assets/home/escrow-timeline.png';
@@ -20,7 +21,6 @@ const half = '(min-width: 800px) 570px, 92vw';
   summary={[
     ['Problem', 'Escrow involves people, deadlines and documents that are confusing if you have never been through it.'],
     ['My role', 'A side project. I did the research, writing and design, with help from my real estate agent, Dan Zia.'],
-    ['When', 'After I bought my own home in 2017.'],
     ['Result', 'The ZiaGroup used it in the packet they give to new buyers.'],
   ]}
   next="hg"
@@ -31,7 +31,7 @@ const half = '(min-width: 800px) 570px, 92vw';
     <h2>Learn it from people who do it every day</h2>
     <div>
       <p>Dan Zia offered his help in exchange for using the finished sheets in his own business. I interviewed him and his business partner, and added what I remembered from my own purchase.</p>
-      <p><a class="button" href={link('/escrow_timeline.pdf')}>Open the cheat sheet (PDF)</a></p>
+      <p><NewTab class="button" href={link('/escrow_timeline.pdf')}>Open the cheat sheet (PDF)</NewTab></p>
     </div>
   </div></section>
 

@@ -1,5 +1,6 @@
 ---
 import Case from '../../layouts/Case.astro';
+import NewTab from '../../components/NewTab.astro';
 import Figure from '../../components/Figure.astro';
 import { link, prototypes } from '../../site';
 import hero from '../../assets/home/turbopatent.png';
@@ -22,7 +23,6 @@ const half = '(min-width: 800px) 570px, 92vw';
   summary={[
     ['Problem', 'Attorneys had a fixed time to answer each Office Action, and began by building the response document by hand.'],
     ['My role', 'UX Designer, then Product Manager and UX Designer. I also ran the user research and wrote CSS and HTML.'],
-    ['When', 'During my time at TurboPatent, January 2014 to June 2016.'],
     ['Result', 'Development was well under way when business priorities changed and the project was shelved. It later returned with a less interactive design.'],
   ]}
   next="agia"
@@ -34,7 +34,7 @@ const half = '(min-width: 800px) 570px, 92vw';
     <div>
       <p>An Office Action is a rejection, or a request to clarify parts of a patent application, from the US Patent and Trademark Office. The attorney's reply starts with a shell: details from the Office Action, a set document structure and large blocks of standard text.</p>
       <p>The sections change with the parts of the application that were rejected, so every shell is a little different.</p>
-      <p><a href={link('/Example_OA_response.pdf')}>Read a sample Office Action response (PDF)</a></p>
+      <p><NewTab href={link('/Example_OA_response.pdf')}>Read a sample Office Action response (PDF)</NewTab></p>
     </div>
   </div></section>
 
@@ -64,7 +64,7 @@ const half = '(min-width: 800px) 570px, 92vw';
       <h2>Agree on a first release and test it</h2>
       <div>
         <p>Once we had agreed what belonged in the first release, I built a prototype to test with users and to show developers how it should behave. I made small changes from that feedback, and development began.</p>
-        <p><a class="button" href={prototypes.shellBuilder}>Open the prototype</a></p>
+        <p><NewTab class="button" href={prototypes.shellBuilder}>Open the prototype</NewTab></p>
       </div>
     </div>
     <Figure src={editor} wide alt="Shell Builder editor with a document outline, the response document, and a panel of details taken from the Office Action" caption="The editor, with details from the Office Action filled in." />

@@ -23,7 +23,7 @@ const full = await getImage({ src, format: 'webp' });
   {
     caption && (
       <figcaption>
-        {caption} <a href={full.src}>View full size<span class="sr">: {caption}</span></a>
+        {caption} <a class="zoom" href={full.src} data-caption={caption} data-alt={alt}>View full size<span class="sr">: {caption}</span></a>
       </figcaption>
     )
   }
