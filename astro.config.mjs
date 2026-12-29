@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
-// The deploy workflow passes the real address and base path, so the same code
-// works at dshank.github.io/portfolio and at danshank.com.
+// The site is published at the root of danshank.com. To build it for another
+// address, set SITE_URL and BASE_PATH.
 export default defineConfig({
   site: process.env.SITE_URL || 'https://danshank.com',
   base: process.env.BASE_PATH || '/',
