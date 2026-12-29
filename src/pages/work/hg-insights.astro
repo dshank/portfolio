@@ -1,5 +1,6 @@
 ---
 import Case from '../../layouts/Case.astro';
+import NewTab from '../../components/NewTab.astro';
 import Figure from '../../components/Figure.astro';
 import hero from '../../assets/hg/top-technologies.png';
 import whiteboard from '../../assets/hg/whiteboard-sketch.png';
@@ -101,7 +102,7 @@ const half = '(min-width: 800px) 570px, 92vw';
       <div>
         <p>Using the customer feedback and the development team's estimates, my product manager and I agreed on what the first version needed. I made a high-fidelity prototype to communicate it.</p>
         <p>I stayed with the developers through the build, specified additions to Whitecap, the design system I created for HG Insights, and committed CSS to polish the result.</p>
-        <p><a class="button" href={prototype}>Open the prototype in Figma</a></p>
+        <p><NewTab class="button" href={prototype}>Open the prototype in Figma</NewTab></p>
       </div>
     </div>
     <div class="pair">

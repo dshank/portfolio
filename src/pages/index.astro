@@ -1,6 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import NewTab from '../components/NewTab.astro';
 import Waveform from '../components/Waveform.astro';
 import { link, projects } from '../site';
 import technologies from '../assets/hg/top-technologies.png';
@@ -29,7 +30,7 @@ const earlier = [
           I'm Dan Shank, Director of Product Design and Design Operations lead at Tyler Technologies. I help teams across the
           company design and build with a shared design system, AI prototyping and tools we test before we adopt.
         </p>
-        <p class="actions"><a class="button" href="#work">See my work</a> <a href={link('/dan_shank_resume.pdf')}>Read my resume</a></p>
+        <p class="actions"><a class="button" href="#work">See my work</a> <NewTab href={link('/dan_shank_resume.pdf')}>Read my resume</NewTab></p>
       </div>
     </div>
   </section>

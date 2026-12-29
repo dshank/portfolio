@@ -1,5 +1,6 @@
 ---
 import Case from '../../layouts/Case.astro';
+import NewTab from '../../components/NewTab.astro';
 import Figure from '../../components/Figure.astro';
 import Waveform from '../../components/Waveform.astro';
 import { prototypes } from '../../site';
@@ -58,7 +59,7 @@ const third = '(min-width: 800px) 370px, 92vw';
     <div>
       <h2>Simple circles made it clear</h2>
       <p>I reduced each cluster to a circle, sized by the number of calls in it. People could select a circle to see its most frequent words and other details that helped them work out what the topic was about.</p>
-      <p><a class="button" href={prototypes.invocaExplorer}>Open the prototype</a></p>
+      <p><NewTab class="button" href={prototypes.invocaExplorer}>Open the prototype</NewTab></p>
     </div>
     <Figure src={circles} sizes={tall} alt="Call topics shown as circles of different sizes, with a bar chart of the selected topic's most frequent words" caption="Iteration 3, topics sized by number of calls." />
   </div></section>
@@ -73,11 +74,11 @@ const third = '(min-width: 800px) 370px, 92vw';
     <div class="trio">
       <div>
         <Figure src={verification} sizes={third} alt="Widget asking whether a call should be marked as a sale, with a call player and thumbs up and thumbs down buttons" caption="Signal verification." />
-        <p>People listen to calls the model sorted and say whether it was right. <a href={prototypes.invocaVerification}>Open the verification prototype</a></p>
+        <p>People listen to calls the model sorted and say whether it was right. <NewTab href={prototypes.invocaVerification}>Open the verification prototype</NewTab></p>
       </div>
       <div>
         <Figure src={threshold} sizes={third} alt="Gauge for the AI prediction confidence threshold, running from wide net to precise, with a recommended setting" caption="Confidence threshold." />
-        <p>People choose between casting a wide net and only marking calls the model is sure about. <a href={prototypes.invocaThreshold}>Open the threshold prototype</a></p>
+        <p>People choose between casting a wide net and only marking calls the model is sure about. <NewTab href={prototypes.invocaThreshold}>Open the threshold prototype</NewTab></p>
       </div>
       <div>
         <Figure src={accuracy} sizes={third} alt="Bar showing a model's overall accuracy as a range from 78 to 92 percent" caption="Model accuracy." />

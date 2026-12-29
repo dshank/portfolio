@@ -143,13 +143,11 @@ html:has(.viewer[open]) { overflow: hidden; }
 .viewer-bar { display: flex; align-items: center; gap: 10px; padding: 10px max(2vw, 14px); }
 .viewer-bar p { flex: 1; max-width: none; margin: 0; font-size: 16px; line-height: 1.35; }
 .viewer-bar button { flex: none; min-height: 44px; padding: 0 18px; border: 1px solid #ffffff80; border-radius: 999px; background: none; color: #fff; font: 650 16px/1 'Instrument Sans Variable', system-ui, sans-serif; cursor: pointer; }
-.viewer-bar button[hidden] { display: none; }
 .viewer-bar .viewer-close { background: var(--peach); border-color: var(--peach); color: var(--navy); }
 .viewer-bar button:hover { background: #fff; border-color: #fff; color: var(--navy); }
 .viewer :focus-visible { outline-color: var(--peach); }
-.viewer-image { flex: 1; min-height: 0; display: flex; overflow: auto; padding: 0 max(2vw, 14px) 14px; outline-offset: -3px; }
+.viewer-image { flex: 1; min-height: 0; display: flex; padding: 0 max(2vw, 14px) 14px; outline-offset: -3px; }
 .viewer-image img { margin: auto; max-height: 100%; background: #fff; border-radius: 4px; }
-.actual .viewer-image img { max-width: none; max-height: none; flex: none; }
 
 @media (max-width: 799px) {
   .split > figure, .split > .frame { margin-top: 22px; }

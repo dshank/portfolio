@@ -3,6 +3,7 @@ import '@fontsource-variable/instrument-sans';
 import '@fontsource-variable/newsreader';
 import '../styles/global.css';
 import { Image, getImage } from 'astro:assets';
+import NewTab from '../components/NewTab.astro';
 import type { ImageMetadata } from 'astro';
 import logo from '../assets/home/logo-white.png';
 import defaultCard from '../assets/hg/global-market-analysis.png';
@@ -47,7 +48,7 @@ const isLive = Astro.site?.hostname === 'danshank.com';
         <nav aria-label="Main">
           <a href={link('/#work')}>Work</a>
           <a href={link('/#about')}>About</a>
-          <a href={link('/dan_shank_resume.pdf')}>Resume</a>
+          <NewTab href={link('/dan_shank_resume.pdf')}>Resume</NewTab>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -59,7 +60,7 @@ const isLive = Astro.site?.hostname === 'danshank.com';
         <p class="mail"><a href={`mailto:${email}`}>{email}</a></p>
         <ul>
           <li><a href={linkedin}>LinkedIn</a></li>
-          <li><a href={link('/dan_shank_resume.pdf')}>Resume (PDF)</a></li>
+          <li><NewTab href={link('/dan_shank_resume.pdf')}>Resume (PDF)</NewTab></li>
           <li>Santa Barbara, CA</li>
         </ul>
       </div>
