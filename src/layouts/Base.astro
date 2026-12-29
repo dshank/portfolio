@@ -64,5 +64,12 @@ const isLive = Astro.site?.hostname === 'danshank.com';
         </ul>
       </div>
     </footer>
+    <script>
+      // Gives the header a solid background once the page has scrolled.
+      const header = document.querySelector('.site-header')!;
+      const update = () => header.classList.toggle('scrolled', scrollY > 8);
+      addEventListener('scroll', update, { passive: true });
+      update();
+    </script>
   </body>
 </html>

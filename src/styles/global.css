@@ -14,7 +14,7 @@
   --serif: 'Newsreader Variable', Georgia, serif;
 }
 * { box-sizing: border-box; min-width: 0; }
-html { scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: 60px; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: #fff; color: var(--ink); font: 400 17px/1.6 'Instrument Sans Variable', system-ui, sans-serif; overflow-x: clip; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 500; line-height: 1.12; margin: 0; text-wrap: balance; letter-spacing: -0.015em; color: var(--navy); }
@@ -37,7 +37,7 @@ main:focus { outline: none; }
 .button:hover { background: var(--navy); }
 
 /* Header and footer */
-.site-header { background: var(--navy); padding-block: 14px; }
+.site-header { position: sticky; top: 0; z-index: 4; background: var(--navy); padding-block: 14px; }
 .site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; }
 .site-header a { color: #fff; text-decoration: none; }
 .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 19px; min-height: 44px; }
@@ -47,16 +47,23 @@ main:focus { outline: none; }
 .site-header :focus-visible, .hero :focus-visible, footer :focus-visible, .case-head :focus-visible { outline-color: var(--peach); }
 footer { background: var(--blues); color: #fff; }
 footer h2, footer a { color: #fff; }
-footer .mail { font-size: clamp(22px, 3.4vw, 40px); font-weight: 650; margin: 14px 0 26px; overflow-wrap: anywhere; }
+footer .mail { font-size: 20px; font-weight: 650; margin: 10px 0 18px; overflow-wrap: anywhere; }
 footer ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 32px; }
 footer li, footer li a { display: flex; align-items: center; min-height: 44px; }
 
-/* On pages with a gradient at the top, the header sits over it so the color runs behind both. */
+/* The header stays in view. On pages with a gradient at the top it starts clear, so the color runs behind it,
+   and turns navy once the page scrolls. */
 :root { --head: 72px; }
-body:has(.hero, .case-head) .site-header { position: absolute; inset: 0 0 auto; background: none; }
+body:has(.hero, .case-head) .site-header { position: fixed; inset: 0 0 auto; background: none; }
+body .site-header.site-header.scrolled { background: var(--navy); padding-block: 8px; box-shadow: 0 2px 14px #0b224233; }
+@media (prefers-reduced-motion: no-preference) { .site-header { transition: background-color 0.2s, padding 0.2s; } }
 @media (max-width: 520px) {
   :root { --head: 120px; }
   .site-header .wrap { flex-direction: column; align-items: flex-start; }
+  /* Once scrolled, phones get one short row: the logo and the links. */
+  .scrolled .wrap { flex-flow: row nowrap; align-items: center; gap: 10px; }
+  .scrolled .brand { font-size: 0; gap: 0; flex: none; }
+  .scrolled nav { gap: clamp(10px, 4vw, 20px); font-size: 16px; }
 }
 
 /* Home */
@@ -88,10 +95,7 @@ body:has(.hero, .case-head) .site-header { position: absolute; inset: 0 0 auto; 
 .feature h3 { font-size: clamp(26px, 2.8vw, 34px); margin-bottom: 12px; }
 h3 a { color: var(--navy); }
 .about { background: linear-gradient(115deg, #f8c9b6, var(--peach) 60%, #ec9d86); }
-.about dl { margin: 22px 0 0; display: grid; gap: 26px 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
-.about dl div { border-top: 3px solid var(--navy); padding-top: 14px; }
-.intro { display: grid; gap: 18px 40px; margin-bottom: clamp(40px, 5vw, 64px); }
-.about h3 { font-size: clamp(26px, 2.8vw, 34px); }
+.intro { display: grid; gap: 18px 40px; }
 dt { font-weight: 700; color: var(--navy); }
 dd { margin: 4px 0 0; }
 .earlier { list-style: none; padding: 0; margin: 34px 0 0; display: grid; gap: 36px 28px; grid-template-columns: minmax(0, 1fr); }
@@ -131,6 +135,21 @@ figcaption a { white-space: nowrap; }
 .next { background: #fff; border-top: 1px solid var(--rule); }
 .next a { font: 500 clamp(29px, 3.9vw, 48px)/1.2 var(--serif); color: var(--navy); }
 .prose h1 { margin-bottom: 18px; }
+
+/* Full-size images, shown over the page */
+html:has(.viewer[open]) { overflow: hidden; }
+.viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: var(--navy); color: #fff; }
+.viewer[open] { display: flex; flex-direction: column; }
+.viewer-bar { display: flex; align-items: center; gap: 10px; padding: 10px max(2vw, 14px); }
+.viewer-bar p { flex: 1; max-width: none; margin: 0; font-size: 16px; line-height: 1.35; }
+.viewer-bar button { flex: none; min-height: 44px; padding: 0 18px; border: 1px solid #ffffff80; border-radius: 999px; background: none; color: #fff; font: 650 16px/1 'Instrument Sans Variable', system-ui, sans-serif; cursor: pointer; }
+.viewer-bar button[hidden] { display: none; }
+.viewer-bar .viewer-close { background: var(--peach); border-color: var(--peach); color: var(--navy); }
+.viewer-bar button:hover { background: #fff; border-color: #fff; color: var(--navy); }
+.viewer :focus-visible { outline-color: var(--peach); }
+.viewer-image { flex: 1; min-height: 0; display: flex; overflow: auto; padding: 0 max(2vw, 14px) 14px; outline-offset: -3px; }
+.viewer-image img { margin: auto; max-height: 100%; background: #fff; border-radius: 4px; }
+.actual .viewer-image img { max-width: none; max-height: none; flex: none; }
 
 @media (max-width: 799px) {
   .split > figure, .split > .frame { margin-top: 22px; }

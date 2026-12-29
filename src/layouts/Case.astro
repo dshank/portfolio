@@ -1,6 +1,7 @@
 ---
 import type { ImageMetadata } from 'astro';
 import Base from './Base.astro';
+import ImageViewer from '../components/ImageViewer.astro';
 import { link, projects } from '../site';
 
 interface Props {
@@ -39,4 +40,5 @@ const { title, description, card, heading, lead, summary, next } = Astro.props;
       <a href={link(projects[next].path)}>{projects[next].name}</a>
     </div></nav>
   </article>
+  <ImageViewer />
 </Base>
