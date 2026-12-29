@@ -1,5 +1,6 @@
 ---
 import Case from '../../layouts/Case.astro';
+import NewTab from '../../components/NewTab.astro';
 import Figure from '../../components/Figure.astro';
 import board from '../../assets/cribbage/board.jpg';
 import sketch from '../../assets/cribbage/sketch.jpg';
@@ -71,5 +72,6 @@ const steps = [
       <Figure src={closed} sizes={half} alt="Board folded shut, with the track lined up on top" caption="Folded." />
       <Figure src={hinges} sizes={half} alt="End of the folded board, showing two brass hinges, two magnets and layers of maple and walnut" caption="Barrel hinges and magnets." />
     </div>
+    <p class="actions"><NewTab class="button" href="https://www.instagram.com/double.run.for.dan/">See more on Instagram</NewTab></p>
   </div></section>
 </Case>
