@@ -18,8 +18,9 @@ npm run build    # write the finished site to dist/
 - `src/pages/[page].html.ts`: forwards old addresses such as `/hg.html`
 - `src/assets/`: images, resized automatically when the site is built
 - `src/styles/global.css`: colors, type and layout
-- `src/site.ts`: contact details, the list of projects, and links to prototypes that are still on Axure Cloud
+- `src/site.ts`: contact details, the list of projects, and links to the prototypes
 - `public/`: files served as they are, including the resume
+- `public/prototypes/`: the AGIA, Invoca and TurboPatent prototypes, exported from Axure. `shared/` holds their fonts and the link back to the case study
 
 ## Publishing
 

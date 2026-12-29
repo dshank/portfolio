@@ -16,13 +16,13 @@ export const projects = {
   escrow: { name: 'Escrow timeline', path: '/work/escrow/' },
 };
 
-/** Prototypes still hosted on Axure Cloud. Change these to link() once the copies are published here. */
+/** Interactive prototypes, published from public/prototypes/. */
 export const prototypes = {
-  invocaExplorer: 'https://6qvze2.axshare.com/signal_explorer.html',
-  invocaVerification: 'https://6qvze2.axshare.com/verification_widget.html',
-  invocaThreshold: 'https://6qvze2.axshare.com/#id=8v3822&p=threshold_overview&c=1',
-  shellBuilder: 'https://edems0.axshare.com/shellbuilder_landing.html',
-  agiaDesktop: 'https://m6gvy5.axshare.com/#id=ydin4v&p=login',
-  agiaMobile: 'https://m6gvy5.axshare.com/#id=l15pk2&p=phone&c=1',
-  agiaStyleGuide: 'https://m6gvy5.axshare.com/#id=4z3d6y&p=style_guide&c=1',
+  invocaExplorer: link('/prototypes/invoca/signal_explorer.html'),
+  invocaVerification: link('/prototypes/invoca/verification_widget.html'),
+  invocaThreshold: link('/prototypes/invoca/threshold_overview.html'),
+  shellBuilder: link('/prototypes/turbopatent/shellbuilder_landing.html'),
+  agiaDesktop: link('/prototypes/agia/login.html'),
+  agiaMobile: link('/prototypes/agia/phone.html'),
+  agiaStyleGuide: link('/prototypes/agia/style_guide.html'),
 };
