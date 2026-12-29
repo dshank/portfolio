@@ -10,10 +10,10 @@ import escrow from '../assets/home/escrow-timeline.png';
 import cribbage from '../assets/home/cribbage-board.jpg';
 
 const now = [
-  ['Design Operations', 'I am helping build a Design Operations practice that scales quality design and front-end work across the company, so teams don\'t each have to learn on their own.'],
-  ['Product analytics', 'I help product teams across the company use Pendo to see how people really use their products, so design and product decisions start from behavior and feedback.'],
-  ['Design system', 'I help refine and evolve Forge, our design language, to support modern product experiences, including chat-based ones. I also lead the accessibility practices that help them work for everyone.'],
-  ['Leading designers', 'I help designers grow into leaders by matching their goals to what the company needs and giving them more ownership.'],
+  ['Design Operations', 'I help scale quality design and front-end work across the company.'],
+  ['Product analytics', 'I help product teams base decisions on how people really use their products.'],
+  ['Design system', 'I help evolve Forge, our design language, for modern, accessible and chat-based experiences.'],
+  ['Leading designers', 'I help designers grow into leaders and take more ownership of their work.'],
 ];
 const earlier = [
   { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: link(projects.turbopatent.path) },
@@ -75,12 +75,12 @@ const earlier = [
         <div>
           <p>
             I believe in a cross-disciplined approach to design. My background is a mix of computer science, quality
-            assurance, user research, product management, interaction design and woodworking. That range helps me take a
-            more holistic view of a design challenge, and makes me a more versatile teammate.
+            assurance, user research, product management, interaction design and woodworking, which helps me take a more
+            holistic view of a design challenge.
           </p>
           <p>
-            I love learning from the people around me. Many wonderful people have helped me become a better designer and
-            communicator, so I look for ways to do the same, in the classroom and at work.
+            I love learning from the people around me. I have also been able to teach a variety of software-related classes
+            as an adjunct at Westmont College, and I love working with students as they transition into the working world.
           </p>
         </div>
       </div>
@@ -88,14 +88,6 @@ const earlier = [
       <dl>
         {now.map(([name, text]) => (<div><dt>{name}</dt><dd>{text}</dd></div>))}
       </dl>
-      <div class="teach">
-        <h3>I'm also a teacher</h3>
-        <p>
-          I have been an adjunct professor of computer science at Westmont College since 2019. In User Centered Design, my
-          students research, sketch, prototype and test their ideas. In Software Development, they learn how to design and
-          build software in groups.
-        </p>
-      </div>
     </div>
   </section>
 

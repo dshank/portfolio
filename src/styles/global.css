@@ -91,7 +91,6 @@ h3 a { color: var(--navy); }
 .about dl { margin: 22px 0 0; display: grid; gap: 26px 40px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
 .about dl div { border-top: 3px solid var(--navy); padding-top: 14px; }
 .intro { display: grid; gap: 18px 40px; margin-bottom: clamp(40px, 5vw, 64px); }
-.teach { border-top: 3px solid var(--navy); margin-top: 40px; padding-top: 18px; display: grid; gap: 8px 40px; }
 .about h3 { font-size: clamp(26px, 2.8vw, 34px); }
 dt { font-weight: 700; color: var(--navy); }
 dd { margin: 4px 0 0; }
@@ -146,7 +145,7 @@ figcaption a { white-space: nowrap; }
   .trio { grid-template-columns: repeat(3, 1fr); }
 }
 @media (min-width: 900px) {
-  .intro, .teach { grid-template-columns: 1fr 2fr; }
+  .intro { grid-template-columns: 1fr 2fr; }
   .feature { grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: center; }
   .feature.flip .pic { order: 2; }
   .feature.flip { grid-template-columns: 1fr 1.5fr; }
