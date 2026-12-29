@@ -1,6 +1,7 @@
 ---
 import Case from '../../layouts/Case.astro';
 import NewTab from '../../components/NewTab.astro';
+import { link, projects } from '../../site';
 import Figure from '../../components/Figure.astro';
 import hero from '../../assets/hg/top-technologies.png';
 import whiteboard from '../../assets/hg/whiteboard-sketch.png';
@@ -116,7 +117,7 @@ const half = '(min-width: 800px) 570px, 92vw';
   <section class="band"><div class="wrap split">
     <h2>Grow the design system along the way</h2>
     <div>
-      <p>I created Whitecap, the design system for HG Insights, and led its adoption alongside our feature work.</p>
+      <p>I had already developed a design system at <a href={link(projects.invoca.path)}>Invoca</a>. At HG Insights I created a new one, Whitecap, and led its adoption alongside our feature work.</p>
       <p>When Market Intelligence needed something Whitecap did not have yet, I specified it as an addition to the system.</p>
     </div>
   </div></section>

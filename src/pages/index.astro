@@ -7,10 +7,13 @@ import { link, projects } from '../site';
 import technologies from '../assets/hg/top-technologies.png';
 import agia from '../assets/home/agia-desktop.png';
 import turbopatent from '../assets/home/turbopatent.png';
+import cribbage from '../assets/home/cribbage-board.jpg';
+import portrait from '../assets/home/dan-shank.jpg';
 
 const earlier = [
   { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: link(projects.turbopatent.path) },
   { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: link(projects.agia.path) },
+  { name: 'Travel cribbage board', text: 'A folding, full-track board in maple, bubinga and walnut. One of many wood projects I build in my spare time.', img: cribbage, fit: true, alt: 'Finished wooden cribbage board with rounded ends and long tracks of peg holes', href: link(projects.cribbage.path) },
 ];
 ---
 
@@ -24,7 +27,7 @@ const earlier = [
         <h1>Product Designer, teacher, gamer, and woodworker</h1>
         <p>
           In my current role, I am the Design Operations lead at Tyler Technologies where I develop tools and systems to enable teams across the
-          company design and build better customer experiences.
+          company to design and build better customer experiences.
         </p>
         <p class="actions"><a class="button" href="#work">See my work</a> <NewTab href={link('/dan_shank_resume.pdf')}>Read my resume</NewTab></p>
       </div>
@@ -62,7 +65,10 @@ const earlier = [
   <section id="about" class="about band">
     <div class="wrap">
       <div class="intro">
-        <h2>About me</h2>
+        <div>
+          <h2>About me</h2>
+          <Picture class="portrait" src={portrait} alt="Dan Shank in a flat cap, with a short beard" formats={['webp']} widths={[320, 640]} sizes="(min-width: 800px) 320px, 220px" />
+        </div>
         <div>
           <p>
             I consider myself a product design generalist with a background in engineering. For most of my career, I have worked at
@@ -84,34 +90,23 @@ const earlier = [
           </p>
         </div>
       </div>
-      <div class="systems">
-        <h3>Design systems and operations</h3>
-        <p>Helping teams share one design language has been part of my work at each of these companies.</p>
-        <dl>
-          <div><dt>Tyler Technologies</dt><dd>Leading Design Operations, and helping to evolve Forge, the design system shared across the company.</dd></div>
-          <div><dt><a href={link(projects.hg.path)}>HG Insights</a></dt><dd>Created Whitecap, the company's design system, and helped teams adopt it.</dd></div>
-          <div><dt><a href={link(projects.invoca.path)}>Invoca</a></dt><dd>Main contributor to the documentation, CSS and HTML for Switchboard, the design system.</dd></div>
-          <div><dt><a href={link(projects.agia.path)}>AGIA</a></dt><dd>Wrote the style guide for the developers building a new customer portal.</dd></div>
-        </dl>
-      </div>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <h2>Earlier work</h2>
+      <h2>Earlier work and side projects</h2>
       <ul class="earlier">
         {
           earlier.map((p) => (
             <li>
-              <div class="pic"><Picture src={p.img} alt={p.alt} formats={['webp']} widths={[400, 720, 1160]} sizes="(min-width: 600px) 46vw, 92vw" /></div>
+              <div class:list={["pic", { fit: p.fit }]}><Picture src={p.img} alt={p.alt} formats={['webp']} widths={[400, 720, 1160]} sizes="(min-width: 1000px) 370px, (min-width: 600px) 46vw, 92vw" /></div>
               <h3><a href={p.href}>{p.name}</a></h3>
               <p>{p.text}</p>
             </li>
           ))
         }
       </ul>
-      <p class="side">Outside of work I build things out of wood, including a <a href={link(projects.cribbage.path)}>travel cribbage board</a>.</p>
     </div>
   </section>
 </Base>
