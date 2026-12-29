@@ -7,25 +7,9 @@ import waveformStill from '../assets/home/invoca-waveform-still.png';
 
 <div class="waveform">
   <Picture src={analyzing} formats={['webp']} alt="Invoca screen titled Analyzing Calls, with a sound wave moving across it" />
+  {/* Visitors who ask for less motion get the still image. */}
   <picture class="wave">
     <source srcset={waveformStill.src} media="(prefers-reduced-motion: reduce)" />
-    <img src={waveform.src} data-still={waveformStill.src} width={waveform.width} height={waveform.height} loading="lazy" alt="" />
+    <img src={waveform.src} width={waveform.width} height={waveform.height} loading="lazy" alt="" />
   </picture>
-  <button type="button" class="pause" aria-label="Pause animation" hidden></button>
 </div>
-
-<script>
-  // Lets people stop the looping sound wave. Visitors who ask for less motion get the still image and no button.
-  const button = document.querySelector<HTMLButtonElement>('.pause');
-  const img = document.querySelector<HTMLImageElement>('.wave img');
-  if (button && img && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    const moving = img.src;
-    button.hidden = false;
-    button.addEventListener('click', () => {
-      const playing = img.src === moving;
-      img.src = playing ? img.dataset.still! : moving;
-      button.classList.toggle('play', playing);
-      button.setAttribute('aria-label', playing ? 'Play animation' : 'Pause animation');
-    });
-  }
-</script>

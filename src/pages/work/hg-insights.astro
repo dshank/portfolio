@@ -1,6 +1,7 @@
 ---
 import Case from '../../layouts/Case.astro';
 import NewTab from '../../components/NewTab.astro';
+import { link, projects } from '../../site';
 import Figure from '../../components/Figure.astro';
 import hero from '../../assets/hg/top-technologies.png';
 import whiteboard from '../../assets/hg/whiteboard-sketch.png';
@@ -101,7 +102,7 @@ const half = '(min-width: 800px) 570px, 92vw';
       <h2>Agree on a first release, then build it together</h2>
       <div>
         <p>Using the customer feedback and the development team's estimates, my product manager and I agreed on what the first version needed. I made a high-fidelity prototype to communicate it.</p>
-        <p>I stayed with the developers through the build, specified additions to Whitecap, the design system I created for HG Insights, and committed CSS to polish the result.</p>
+        <p>I stayed with the developers through the build and committed CSS to polish the result.</p>
         <p><NewTab class="button" href={prototype}>Open the prototype in Figma</NewTab></p>
       </div>
     </div>
@@ -110,6 +111,14 @@ const half = '(min-width: 800px) 570px, 92vw';
       <Figure src={segment} sizes={half} alt="Segment Analysis dashboard with four charts, by country, industry, revenue range and employee range" caption="Segment Analysis." />
       <Figure src={heatmap} sizes={half} alt="Spend Dynamics heatmap of industries by country, with darker cells for higher spend" caption="Spend Dynamics." />
       <Figure src={share} sizes={half} alt="Technology Market Share chart comparing five products across industries" caption="Technology Market Share." />
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap split">
+    <h2>Grow the design system along the way</h2>
+    <div>
+      <p>I had already developed a design system at <a href={link(projects.invoca.path)}>Invoca</a>. At HG Insights I created a new one, Whitecap, and led its adoption alongside our feature work.</p>
+      <p>When Market Intelligence needed something Whitecap did not have yet, I specified it as an addition to the system.</p>
     </div>
   </div></section>
 

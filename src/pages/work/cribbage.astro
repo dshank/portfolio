@@ -1,5 +1,6 @@
 ---
 import Case from '../../layouts/Case.astro';
+import NewTab from '../../components/NewTab.astro';
 import Figure from '../../components/Figure.astro';
 import board from '../../assets/cribbage/board.jpg';
 import sketch from '../../assets/cribbage/sketch.jpg';
@@ -45,7 +46,7 @@ const steps = [
     ['Materials', 'Maple, bubinga, walnut, rare earth magnets and barrel hinges.'],
     ['Tools', 'Paper and pencil, Sketch, chop saw, palm router, glue and clamps, random orbital sander, drill press, foam brushes and tung oil.'],
   ]}
-  next="escrow"
+  next="hg"
 >
   <Figure slot="hero" src={board} eager alt="Finished cribbage board, open, with a dark red track on a pale maple base" caption="The finished board." />
 
@@ -71,5 +72,6 @@ const steps = [
       <Figure src={closed} sizes={half} alt="Board folded shut, with the track lined up on top" caption="Folded." />
       <Figure src={hinges} sizes={half} alt="End of the folded board, showing two brass hinges, two magnets and layers of maple and walnut" caption="Barrel hinges and magnets." />
     </div>
+    <p class="actions"><NewTab class="button" href="https://www.instagram.com/double.run.for.dan/">See more on Instagram</NewTab></p>
   </div></section>
 </Case>
