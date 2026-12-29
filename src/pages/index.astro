@@ -7,14 +7,10 @@ import { link, projects } from '../site';
 import technologies from '../assets/hg/top-technologies.png';
 import agia from '../assets/home/agia-desktop.png';
 import turbopatent from '../assets/home/turbopatent.png';
-import escrow from '../assets/home/escrow-timeline.png';
-import cribbage from '../assets/home/cribbage-board.jpg';
 
 const earlier = [
   { name: 'TurboPatent', text: 'Led UX design, and later managed products, for tools that help patent attorneys draft applications and respond to the patent office.', img: turbopatent, alt: 'TurboPatent screen for creating an Office Action response from a template', href: link(projects.turbopatent.path) },
   { name: 'AGIA MyAccount portal', text: 'Redesigned an insurance account portal for desktop and mobile, with a style guide and usability tests with customers.', img: agia, alt: 'MyAccount home page showing payments due and active insurance products', href: link(projects.agia.path) },
-  { name: 'Travel cribbage board', text: 'A folding, full-track board in maple, bubinga and walnut. One of many wood projects I build in my spare time.', img: cribbage, fit: true, alt: 'Finished wooden cribbage board with rounded ends and long tracks of peg holes', href: link(projects.cribbage.path) },
-  { name: 'Escrow timeline', text: 'A cheat sheet that shows first-time home buyers the people, documents and deadlines in escrow. I made it after buying my own home.', img: escrow, fit: true, alt: 'Timeline of the escrow process from accepted offer to close, with the deposit, inspection, appraisal and loan deadlines marked', href: link(projects.escrow.path) },
 ];
 ---
 
@@ -79,28 +75,43 @@ const earlier = [
             and delightful experience that fits within the constraints of the technology, design language, and timeframes in front of me.
           </p>
           <p>
+            I lead with a player-coach style. I look for ways to give my designers the tools they need to do their jobs, and to
+            connect their work with other people and projects in the company that they can partner with or influence.
+          </p>
+          <p>
             I also love teaching and mentoring others, both in the classroom and workplace. I have taught a variety of software-related classes
             as an adjunct at Westmont College, and enjoy working with students as they transition into the working world.
           </p>
         </div>
+      </div>
+      <div class="systems">
+        <h3>Design systems and operations</h3>
+        <p>Helping teams share one design language has been part of my work at each of these companies.</p>
+        <dl>
+          <div><dt>Tyler Technologies</dt><dd>Leading Design Operations, and helping to evolve Forge, the design system shared across the company.</dd></div>
+          <div><dt><a href={link(projects.hg.path)}>HG Insights</a></dt><dd>Created Whitecap, the company's design system, and helped teams adopt it.</dd></div>
+          <div><dt><a href={link(projects.invoca.path)}>Invoca</a></dt><dd>Main contributor to the documentation, CSS and HTML for Switchboard, the design system.</dd></div>
+          <div><dt><a href={link(projects.agia.path)}>AGIA</a></dt><dd>Wrote the style guide for the developers building a new customer portal.</dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
   <section class="band">
     <div class="wrap">
-      <h2>Earlier work and side projects</h2>
+      <h2>Earlier work</h2>
       <ul class="earlier">
         {
           earlier.map((p) => (
             <li>
-              <div class:list={["pic", { fit: p.fit }]}><Picture src={p.img} alt={p.alt} formats={['webp']} widths={[400, 720]} sizes="(min-width: 800px) 370px, 92vw" /></div>
+              <div class="pic"><Picture src={p.img} alt={p.alt} formats={['webp']} widths={[400, 720, 1160]} sizes="(min-width: 600px) 46vw, 92vw" /></div>
               <h3><a href={p.href}>{p.name}</a></h3>
               <p>{p.text}</p>
             </li>
           ))
         }
       </ul>
+      <p class="side">Outside of work I build things out of wood, including a <a href={link(projects.cribbage.path)}>travel cribbage board</a>.</p>
     </div>
   </section>
 </Base>
